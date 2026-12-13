@@ -1,0 +1,6314 @@
+{
+  "summary": {
+    "assets": 94,
+    "english": 48,
+    "mandarin": 46,
+    "front": 47,
+    "side": 47,
+    "worstMAE": 3.0364,
+    "worstMAEAsset": "MouthSide-y.png",
+    "lowestCorrelation": 0.996958,
+    "lowestCorrelationAsset": "MouthSideMandarin-x.png",
+    "failures": []
+  },
+  "assets": [
+    {
+      "asset": "MouthFront-m.png",
+      "language": "english",
+      "orientation": "front",
+      "phoneme": "m",
+      "sourceGroup": "front_words_A",
+      "maxMAE": 2.1199,
+      "minCorrelation": 0.998231,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 9,
+          "frame": 9,
+          "mae": 2.1099,
+          "correlation": 0.998235
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 10,
+          "frame": 10,
+          "mae": 2.1089,
+          "correlation": 0.998239
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 11,
+          "frame": 11,
+          "mae": 2.1137,
+          "correlation": 0.998231
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 12,
+          "frame": 12,
+          "mae": 2.1095,
+          "correlation": 0.998251
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 13,
+          "frame": 13,
+          "mae": 2.0998,
+          "correlation": 0.998282
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 14,
+          "frame": 14,
+          "mae": 2.0893,
+          "correlation": 0.998345
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 15,
+          "frame": 15,
+          "mae": 2.1176,
+          "correlation": 0.998461
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 16,
+          "frame": 16,
+          "mae": 2.1199,
+          "correlation": 0.998456
+        }
+      ]
+    },
+    {
+      "asset": "MouthFront-p.png",
+      "language": "english",
+      "orientation": "front",
+      "phoneme": "p",
+      "sourceGroup": "front_words_A",
+      "maxMAE": 2.2174,
+      "minCorrelation": 0.998222,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 64,
+          "frame": 64,
+          "mae": 2.1172,
+          "correlation": 0.998224
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 65,
+          "frame": 65,
+          "mae": 2.1027,
+          "correlation": 0.998222
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 66,
+          "frame": 66,
+          "mae": 2.096,
+          "correlation": 0.998251
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 67,
+          "frame": 67,
+          "mae": 2.145,
+          "correlation": 0.998428
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 68,
+          "frame": 68,
+          "mae": 2.1894,
+          "correlation": 0.998525
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 69,
+          "frame": 69,
+          "mae": 2.2115,
+          "correlation": 0.998543
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 70,
+          "frame": 70,
+          "mae": 2.2127,
+          "correlation": 0.998526
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 71,
+          "frame": 71,
+          "mae": 2.2174,
+          "correlation": 0.998532
+        }
+      ]
+    },
+    {
+      "asset": "MouthFront-b.png",
+      "language": "english",
+      "orientation": "front",
+      "phoneme": "b",
+      "sourceGroup": "front_words_A",
+      "maxMAE": 2.1602,
+      "minCorrelation": 0.998249,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 129,
+          "frame": 129,
+          "mae": 2.1166,
+          "correlation": 0.998254
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 130,
+          "frame": 130,
+          "mae": 2.1149,
+          "correlation": 0.998254
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 131,
+          "frame": 131,
+          "mae": 2.1298,
+          "correlation": 0.998249
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 132,
+          "frame": 132,
+          "mae": 2.1298,
+          "correlation": 0.998365
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 133,
+          "frame": 133,
+          "mae": 2.153,
+          "correlation": 0.998345
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 134,
+          "frame": 134,
+          "mae": 2.1602,
+          "correlation": 0.998328
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 135,
+          "frame": 135,
+          "mae": 2.1514,
+          "correlation": 0.99833
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 136,
+          "frame": 136,
+          "mae": 2.1514,
+          "correlation": 0.998319
+        }
+      ]
+    },
+    {
+      "asset": "MouthFront-f.png",
+      "language": "english",
+      "orientation": "front",
+      "phoneme": "f",
+      "sourceGroup": "front_words_A",
+      "maxMAE": 2.2142,
+      "minCorrelation": 0.99812,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 187,
+          "frame": 187,
+          "mae": 2.1663,
+          "correlation": 0.99812
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 188,
+          "frame": 188,
+          "mae": 2.1551,
+          "correlation": 0.998123
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 189,
+          "frame": 189,
+          "mae": 2.13,
+          "correlation": 0.998202
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 190,
+          "frame": 190,
+          "mae": 2.1474,
+          "correlation": 0.998236
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 191,
+          "frame": 191,
+          "mae": 2.1974,
+          "correlation": 0.998401
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 192,
+          "frame": 192,
+          "mae": 2.2082,
+          "correlation": 0.998411
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 193,
+          "frame": 193,
+          "mae": 2.2142,
+          "correlation": 0.998364
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 194,
+          "frame": 194,
+          "mae": 2.2076,
+          "correlation": 0.998337
+        }
+      ]
+    },
+    {
+      "asset": "MouthFront-v.png",
+      "language": "english",
+      "orientation": "front",
+      "phoneme": "v",
+      "sourceGroup": "front_words_B",
+      "maxMAE": 2.5622,
+      "minCorrelation": 0.997923,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 17,
+          "frame": 17,
+          "mae": 2.5622,
+          "correlation": 0.997923
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 18,
+          "frame": 18,
+          "mae": 2.5055,
+          "correlation": 0.997996
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 19,
+          "frame": 19,
+          "mae": 2.4535,
+          "correlation": 0.997977
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 20,
+          "frame": 20,
+          "mae": 2.4253,
+          "correlation": 0.998012
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 21,
+          "frame": 21,
+          "mae": 2.3914,
+          "correlation": 0.998049
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 22,
+          "frame": 22,
+          "mae": 2.3686,
+          "correlation": 0.99825
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 23,
+          "frame": 23,
+          "mae": 2.5465,
+          "correlation": 0.998101
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 24,
+          "frame": 24,
+          "mae": 2.5514,
+          "correlation": 0.998094
+        }
+      ]
+    },
+    {
+      "asset": "MouthFront-th.png",
+      "language": "english",
+      "orientation": "front",
+      "phoneme": "th",
+      "sourceGroup": "front_words_B",
+      "maxMAE": 2.4855,
+      "minCorrelation": 0.997886,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 66,
+          "frame": 66,
+          "mae": 2.4615,
+          "correlation": 0.997897
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 67,
+          "frame": 67,
+          "mae": 2.4555,
+          "correlation": 0.997895
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 68,
+          "frame": 68,
+          "mae": 2.4711,
+          "correlation": 0.997886
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 69,
+          "frame": 69,
+          "mae": 2.4828,
+          "correlation": 0.997934
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 70,
+          "frame": 70,
+          "mae": 2.4855,
+          "correlation": 0.998031
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 71,
+          "frame": 71,
+          "mae": 2.4707,
+          "correlation": 0.998075
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 72,
+          "frame": 72,
+          "mae": 2.452,
+          "correlation": 0.998083
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 73,
+          "frame": 73,
+          "mae": 2.4626,
+          "correlation": 0.998052
+        }
+      ]
+    },
+    {
+      "asset": "MouthFront-dh.png",
+      "language": "english",
+      "orientation": "front",
+      "phoneme": "dh",
+      "sourceGroup": "front_words_B",
+      "maxMAE": 2.5024,
+      "minCorrelation": 0.997865,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 117,
+          "frame": 117,
+          "mae": 2.4953,
+          "correlation": 0.997865
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 118,
+          "frame": 118,
+          "mae": 2.4984,
+          "correlation": 0.997876
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 119,
+          "frame": 119,
+          "mae": 2.5024,
+          "correlation": 0.997912
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 120,
+          "frame": 120,
+          "mae": 2.4785,
+          "correlation": 0.997964
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 121,
+          "frame": 121,
+          "mae": 2.4788,
+          "correlation": 0.998039
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 122,
+          "frame": 122,
+          "mae": 2.4701,
+          "correlation": 0.998096
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 123,
+          "frame": 123,
+          "mae": 2.4583,
+          "correlation": 0.998108
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 124,
+          "frame": 124,
+          "mae": 2.4705,
+          "correlation": 0.998042
+        }
+      ]
+    },
+    {
+      "asset": "MouthFront-t.png",
+      "language": "english",
+      "orientation": "front",
+      "phoneme": "t",
+      "sourceGroup": "front_words_B",
+      "maxMAE": 2.4818,
+      "minCorrelation": 0.997982,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 177,
+          "frame": 177,
+          "mae": 2.4608,
+          "correlation": 0.997982
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 178,
+          "frame": 178,
+          "mae": 2.4622,
+          "correlation": 0.998007
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 179,
+          "frame": 179,
+          "mae": 2.4658,
+          "correlation": 0.998062
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 180,
+          "frame": 180,
+          "mae": 2.4818,
+          "correlation": 0.998075
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 181,
+          "frame": 181,
+          "mae": 2.473,
+          "correlation": 0.998112
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 182,
+          "frame": 182,
+          "mae": 2.4767,
+          "correlation": 0.998116
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 183,
+          "frame": 183,
+          "mae": 2.4739,
+          "correlation": 0.998132
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 184,
+          "frame": 184,
+          "mae": 2.4793,
+          "correlation": 0.998096
+        }
+      ]
+    },
+    {
+      "asset": "MouthFront-d.png",
+      "language": "english",
+      "orientation": "front",
+      "phoneme": "d",
+      "sourceGroup": "front_words_C",
+      "maxMAE": 2.1479,
+      "minCorrelation": 0.998357,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 12,
+          "frame": 12,
+          "mae": 2.131,
+          "correlation": 0.998357
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 13,
+          "frame": 13,
+          "mae": 2.1221,
+          "correlation": 0.998396
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 14,
+          "frame": 14,
+          "mae": 2.1176,
+          "correlation": 0.998438
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 15,
+          "frame": 15,
+          "mae": 2.1479,
+          "correlation": 0.99844
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 16,
+          "frame": 16,
+          "mae": 2.1397,
+          "correlation": 0.998499
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 17,
+          "frame": 17,
+          "mae": 2.1267,
+          "correlation": 0.998523
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 18,
+          "frame": 18,
+          "mae": 2.1343,
+          "correlation": 0.998489
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 19,
+          "frame": 19,
+          "mae": 2.1367,
+          "correlation": 0.998479
+        }
+      ]
+    },
+    {
+      "asset": "MouthFront-n.png",
+      "language": "english",
+      "orientation": "front",
+      "phoneme": "n",
+      "sourceGroup": "front_words_C",
+      "maxMAE": 2.1552,
+      "minCorrelation": 0.99838,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 65,
+          "frame": 65,
+          "mae": 2.1543,
+          "correlation": 0.998381
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 66,
+          "frame": 66,
+          "mae": 2.155,
+          "correlation": 0.99838
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 67,
+          "frame": 67,
+          "mae": 2.1457,
+          "correlation": 0.998408
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 68,
+          "frame": 68,
+          "mae": 2.1552,
+          "correlation": 0.998381
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 69,
+          "frame": 69,
+          "mae": 2.1326,
+          "correlation": 0.998394
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 70,
+          "frame": 70,
+          "mae": 2.1247,
+          "correlation": 0.998444
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 71,
+          "frame": 71,
+          "mae": 2.1552,
+          "correlation": 0.998501
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 72,
+          "frame": 72,
+          "mae": 2.1485,
+          "correlation": 0.998536
+        }
+      ]
+    },
+    {
+      "asset": "MouthFront-l.png",
+      "language": "english",
+      "orientation": "front",
+      "phoneme": "l",
+      "sourceGroup": "front_words_C",
+      "maxMAE": 2.2119,
+      "minCorrelation": 0.998192,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 123,
+          "frame": 123,
+          "mae": 2.1962,
+          "correlation": 0.998207
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 124,
+          "frame": 124,
+          "mae": 2.2074,
+          "correlation": 0.998196
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 125,
+          "frame": 125,
+          "mae": 2.2045,
+          "correlation": 0.998192
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 126,
+          "frame": 126,
+          "mae": 2.2081,
+          "correlation": 0.998192
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 127,
+          "frame": 127,
+          "mae": 2.204,
+          "correlation": 0.998205
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 128,
+          "frame": 128,
+          "mae": 2.2119,
+          "correlation": 0.998228
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 129,
+          "frame": 129,
+          "mae": 2.194,
+          "correlation": 0.998327
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 130,
+          "frame": 130,
+          "mae": 2.2081,
+          "correlation": 0.998331
+        }
+      ]
+    },
+    {
+      "asset": "MouthFront-r.png",
+      "language": "english",
+      "orientation": "front",
+      "phoneme": "r",
+      "sourceGroup": "front_words_C",
+      "maxMAE": 2.1764,
+      "minCorrelation": 0.998303,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 192,
+          "frame": 192,
+          "mae": 2.0737,
+          "correlation": 0.998334
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 193,
+          "frame": 193,
+          "mae": 2.0723,
+          "correlation": 0.998303
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 194,
+          "frame": 194,
+          "mae": 2.0586,
+          "correlation": 0.998312
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 195,
+          "frame": 195,
+          "mae": 2.0671,
+          "correlation": 0.998311
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 196,
+          "frame": 196,
+          "mae": 2.0657,
+          "correlation": 0.998323
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 197,
+          "frame": 197,
+          "mae": 2.0641,
+          "correlation": 0.998325
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 198,
+          "frame": 198,
+          "mae": 2.0915,
+          "correlation": 0.998493
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 199,
+          "frame": 199,
+          "mae": 2.1764,
+          "correlation": 0.998413
+        }
+      ]
+    },
+    {
+      "asset": "MouthFront-k.png",
+      "language": "english",
+      "orientation": "front",
+      "phoneme": "k",
+      "sourceGroup": "front_words_D",
+      "maxMAE": 2.2858,
+      "minCorrelation": 0.998269,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 14,
+          "frame": 14,
+          "mae": 2.2001,
+          "correlation": 0.998278
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 15,
+          "frame": 15,
+          "mae": 2.2027,
+          "correlation": 0.998276
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 16,
+          "frame": 16,
+          "mae": 2.23,
+          "correlation": 0.998269
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 17,
+          "frame": 17,
+          "mae": 2.2555,
+          "correlation": 0.998282
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 18,
+          "frame": 18,
+          "mae": 2.2644,
+          "correlation": 0.998332
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 19,
+          "frame": 19,
+          "mae": 2.2858,
+          "correlation": 0.998342
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 20,
+          "frame": 20,
+          "mae": 2.2803,
+          "correlation": 0.998369
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 21,
+          "frame": 21,
+          "mae": 2.2728,
+          "correlation": 0.998385
+        }
+      ]
+    },
+    {
+      "asset": "MouthFront-g.png",
+      "language": "english",
+      "orientation": "front",
+      "phoneme": "g",
+      "sourceGroup": "front_words_D",
+      "maxMAE": 2.1794,
+      "minCorrelation": 0.998357,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 70,
+          "frame": 70,
+          "mae": 2.1794,
+          "correlation": 0.998357
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 71,
+          "frame": 71,
+          "mae": 2.1615,
+          "correlation": 0.998376
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 72,
+          "frame": 72,
+          "mae": 2.1499,
+          "correlation": 0.998465
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 73,
+          "frame": 73,
+          "mae": 2.1374,
+          "correlation": 0.998521
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 74,
+          "frame": 74,
+          "mae": 2.1568,
+          "correlation": 0.998512
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 75,
+          "frame": 75,
+          "mae": 2.1469,
+          "correlation": 0.998526
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 76,
+          "frame": 76,
+          "mae": 2.1324,
+          "correlation": 0.998551
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 77,
+          "frame": 77,
+          "mae": 2.1279,
+          "correlation": 0.99851
+        }
+      ]
+    },
+    {
+      "asset": "MouthFront-ng.png",
+      "language": "english",
+      "orientation": "front",
+      "phoneme": "ng",
+      "sourceGroup": "front_words_D",
+      "maxMAE": 2.1767,
+      "minCorrelation": 0.99825,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 144,
+          "frame": 144,
+          "mae": 2.1748,
+          "correlation": 0.998307
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 145,
+          "frame": 145,
+          "mae": 2.1765,
+          "correlation": 0.998277
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 146,
+          "frame": 146,
+          "mae": 2.1767,
+          "correlation": 0.998259
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 147,
+          "frame": 147,
+          "mae": 2.1722,
+          "correlation": 0.99825
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 148,
+          "frame": 148,
+          "mae": 2.1655,
+          "correlation": 0.998265
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 149,
+          "frame": 149,
+          "mae": 2.1702,
+          "correlation": 0.99825
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 150,
+          "frame": 150,
+          "mae": 2.1712,
+          "correlation": 0.998257
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 151,
+          "frame": 151,
+          "mae": 2.1716,
+          "correlation": 0.998255
+        }
+      ]
+    },
+    {
+      "asset": "MouthFront-h.png",
+      "language": "english",
+      "orientation": "front",
+      "phoneme": "h",
+      "sourceGroup": "front_words_D",
+      "maxMAE": 2.3276,
+      "minCorrelation": 0.99828,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 183,
+          "frame": 183,
+          "mae": 2.3067,
+          "correlation": 0.9983
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 184,
+          "frame": 184,
+          "mae": 2.3186,
+          "correlation": 0.99828
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 185,
+          "frame": 185,
+          "mae": 2.3229,
+          "correlation": 0.998318
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 186,
+          "frame": 186,
+          "mae": 2.3264,
+          "correlation": 0.998308
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 187,
+          "frame": 187,
+          "mae": 2.3276,
+          "correlation": 0.998335
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 188,
+          "frame": 188,
+          "mae": 2.3091,
+          "correlation": 0.998317
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 189,
+          "frame": 189,
+          "mae": 2.296,
+          "correlation": 0.998333
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 190,
+          "frame": 190,
+          "mae": 2.2757,
+          "correlation": 0.998346
+        }
+      ]
+    },
+    {
+      "asset": "MouthFront-s.png",
+      "language": "english",
+      "orientation": "front",
+      "phoneme": "s",
+      "sourceGroup": "front_words_E",
+      "maxMAE": 2.1553,
+      "minCorrelation": 0.998323,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 23,
+          "frame": 23,
+          "mae": 2.113,
+          "correlation": 0.998323
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 24,
+          "frame": 24,
+          "mae": 2.1063,
+          "correlation": 0.998323
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 25,
+          "frame": 25,
+          "mae": 2.1043,
+          "correlation": 0.998347
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 26,
+          "frame": 26,
+          "mae": 2.1046,
+          "correlation": 0.998337
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 27,
+          "frame": 27,
+          "mae": 2.0997,
+          "correlation": 0.998345
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 28,
+          "frame": 28,
+          "mae": 2.1017,
+          "correlation": 0.998346
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 29,
+          "frame": 29,
+          "mae": 2.1184,
+          "correlation": 0.998368
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 30,
+          "frame": 30,
+          "mae": 2.1553,
+          "correlation": 0.998435
+        }
+      ]
+    },
+    {
+      "asset": "MouthFront-z.png",
+      "language": "english",
+      "orientation": "front",
+      "phoneme": "z",
+      "sourceGroup": "front_words_E",
+      "maxMAE": 2.1697,
+      "minCorrelation": 0.998337,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 66,
+          "frame": 66,
+          "mae": 2.1696,
+          "correlation": 0.998346
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 67,
+          "frame": 67,
+          "mae": 2.1658,
+          "correlation": 0.998343
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 68,
+          "frame": 68,
+          "mae": 2.1697,
+          "correlation": 0.998337
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 69,
+          "frame": 69,
+          "mae": 2.1421,
+          "correlation": 0.998364
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 70,
+          "frame": 70,
+          "mae": 2.1419,
+          "correlation": 0.998358
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 71,
+          "frame": 71,
+          "mae": 2.1282,
+          "correlation": 0.998391
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 72,
+          "frame": 72,
+          "mae": 2.1403,
+          "correlation": 0.99838
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 73,
+          "frame": 73,
+          "mae": 2.1437,
+          "correlation": 0.998379
+        }
+      ]
+    },
+    {
+      "asset": "MouthFront-sh.png",
+      "language": "english",
+      "orientation": "front",
+      "phoneme": "sh",
+      "sourceGroup": "front_words_E",
+      "maxMAE": 2.1708,
+      "minCorrelation": 0.998261,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 127,
+          "frame": 127,
+          "mae": 2.1596,
+          "correlation": 0.998282
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 128,
+          "frame": 128,
+          "mae": 2.1596,
+          "correlation": 0.998281
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 129,
+          "frame": 129,
+          "mae": 2.1708,
+          "correlation": 0.998261
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 130,
+          "frame": 130,
+          "mae": 2.1621,
+          "correlation": 0.998285
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 131,
+          "frame": 131,
+          "mae": 2.164,
+          "correlation": 0.998287
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 132,
+          "frame": 132,
+          "mae": 2.1604,
+          "correlation": 0.998299
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 133,
+          "frame": 133,
+          "mae": 2.1571,
+          "correlation": 0.99831
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 134,
+          "frame": 134,
+          "mae": 2.1447,
+          "correlation": 0.998356
+        }
+      ]
+    },
+    {
+      "asset": "MouthFront-zh.png",
+      "language": "english",
+      "orientation": "front",
+      "phoneme": "zh",
+      "sourceGroup": "front_words_E",
+      "maxMAE": 2.1745,
+      "minCorrelation": 0.998282,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 199,
+          "frame": 199,
+          "mae": 2.1745,
+          "correlation": 0.998404
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 200,
+          "frame": 200,
+          "mae": 2.1631,
+          "correlation": 0.998397
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 201,
+          "frame": 201,
+          "mae": 2.1651,
+          "correlation": 0.998359
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 202,
+          "frame": 202,
+          "mae": 2.1638,
+          "correlation": 0.99833
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 203,
+          "frame": 203,
+          "mae": 2.1508,
+          "correlation": 0.998321
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 204,
+          "frame": 204,
+          "mae": 2.1539,
+          "correlation": 0.998295
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 205,
+          "frame": 205,
+          "mae": 2.1542,
+          "correlation": 0.998287
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 206,
+          "frame": 206,
+          "mae": 2.1328,
+          "correlation": 0.998282
+        }
+      ]
+    },
+    {
+      "asset": "MouthFront-ch.png",
+      "language": "english",
+      "orientation": "front",
+      "phoneme": "ch",
+      "sourceGroup": "front_words_F",
+      "maxMAE": 2.5082,
+      "minCorrelation": 0.997959,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 12,
+          "frame": 12,
+          "mae": 2.5082,
+          "correlation": 0.997959
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 13,
+          "frame": 13,
+          "mae": 2.4489,
+          "correlation": 0.998042
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 14,
+          "frame": 14,
+          "mae": 2.4481,
+          "correlation": 0.998009
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 15,
+          "frame": 15,
+          "mae": 2.4534,
+          "correlation": 0.998021
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 16,
+          "frame": 16,
+          "mae": 2.4387,
+          "correlation": 0.998091
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 17,
+          "frame": 17,
+          "mae": 2.4402,
+          "correlation": 0.998115
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 18,
+          "frame": 18,
+          "mae": 2.4428,
+          "correlation": 0.998152
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 19,
+          "frame": 19,
+          "mae": 2.4631,
+          "correlation": 0.998119
+        }
+      ]
+    },
+    {
+      "asset": "MouthFront-jh.png",
+      "language": "english",
+      "orientation": "front",
+      "phoneme": "jh",
+      "sourceGroup": "front_words_F",
+      "maxMAE": 2.3981,
+      "minCorrelation": 0.998169,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 62,
+          "frame": 62,
+          "mae": 2.387,
+          "correlation": 0.998189
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 63,
+          "frame": 63,
+          "mae": 2.3804,
+          "correlation": 0.998183
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 64,
+          "frame": 64,
+          "mae": 2.3864,
+          "correlation": 0.998203
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 65,
+          "frame": 65,
+          "mae": 2.3873,
+          "correlation": 0.998187
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 66,
+          "frame": 66,
+          "mae": 2.3981,
+          "correlation": 0.998169
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 67,
+          "frame": 67,
+          "mae": 2.394,
+          "correlation": 0.998207
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 68,
+          "frame": 68,
+          "mae": 2.3702,
+          "correlation": 0.998285
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 69,
+          "frame": 69,
+          "mae": 2.3493,
+          "correlation": 0.99829
+        }
+      ]
+    },
+    {
+      "asset": "MouthFront-w.png",
+      "language": "english",
+      "orientation": "front",
+      "phoneme": "w",
+      "sourceGroup": "front_words_F",
+      "maxMAE": 2.3509,
+      "minCorrelation": 0.998078,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 117,
+          "frame": 117,
+          "mae": 2.3509,
+          "correlation": 0.998114
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 118,
+          "frame": 118,
+          "mae": 2.348,
+          "correlation": 0.998098
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 119,
+          "frame": 119,
+          "mae": 2.3494,
+          "correlation": 0.998096
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 120,
+          "frame": 120,
+          "mae": 2.308,
+          "correlation": 0.998121
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 121,
+          "frame": 121,
+          "mae": 2.3062,
+          "correlation": 0.99812
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 122,
+          "frame": 122,
+          "mae": 2.3127,
+          "correlation": 0.998103
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 123,
+          "frame": 123,
+          "mae": 2.3143,
+          "correlation": 0.998082
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 124,
+          "frame": 124,
+          "mae": 2.3193,
+          "correlation": 0.998078
+        }
+      ]
+    },
+    {
+      "asset": "MouthFront-y.png",
+      "language": "english",
+      "orientation": "front",
+      "phoneme": "y",
+      "sourceGroup": "front_words_F",
+      "maxMAE": 2.5352,
+      "minCorrelation": 0.99807,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 176,
+          "frame": 176,
+          "mae": 2.4659,
+          "correlation": 0.998083
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 177,
+          "frame": 177,
+          "mae": 2.4714,
+          "correlation": 0.998082
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 178,
+          "frame": 178,
+          "mae": 2.4716,
+          "correlation": 0.998092
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 179,
+          "frame": 179,
+          "mae": 2.4896,
+          "correlation": 0.99808
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 180,
+          "frame": 180,
+          "mae": 2.4764,
+          "correlation": 0.998088
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 181,
+          "frame": 181,
+          "mae": 2.4913,
+          "correlation": 0.998088
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 182,
+          "frame": 182,
+          "mae": 2.5018,
+          "correlation": 0.99807
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 183,
+          "frame": 183,
+          "mae": 2.5352,
+          "correlation": 0.99812
+        }
+      ]
+    },
+    {
+      "asset": "MouthSide-m.png",
+      "language": "english",
+      "orientation": "side",
+      "phoneme": "m",
+      "sourceGroup": "side_words_A",
+      "maxMAE": 2.7966,
+      "minCorrelation": 0.997738,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 7,
+          "frame": 7,
+          "mae": 2.7873,
+          "correlation": 0.997782
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 8,
+          "frame": 8,
+          "mae": 2.7921,
+          "correlation": 0.997738
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 9,
+          "frame": 9,
+          "mae": 2.7955,
+          "correlation": 0.997751
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 10,
+          "frame": 10,
+          "mae": 2.7739,
+          "correlation": 0.997758
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 11,
+          "frame": 11,
+          "mae": 2.7966,
+          "correlation": 0.997836
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 12,
+          "frame": 12,
+          "mae": 2.7839,
+          "correlation": 0.997953
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 13,
+          "frame": 13,
+          "mae": 2.7776,
+          "correlation": 0.997979
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 14,
+          "frame": 14,
+          "mae": 2.7765,
+          "correlation": 0.997959
+        }
+      ]
+    },
+    {
+      "asset": "MouthSide-p.png",
+      "language": "english",
+      "orientation": "side",
+      "phoneme": "p",
+      "sourceGroup": "side_words_A",
+      "maxMAE": 2.9287,
+      "minCorrelation": 0.997649,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 51,
+          "frame": 51,
+          "mae": 2.8646,
+          "correlation": 0.997649
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 52,
+          "frame": 52,
+          "mae": 2.8483,
+          "correlation": 0.997652
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 53,
+          "frame": 53,
+          "mae": 2.9137,
+          "correlation": 0.99774
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 54,
+          "frame": 54,
+          "mae": 2.9287,
+          "correlation": 0.997921
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 55,
+          "frame": 55,
+          "mae": 2.9233,
+          "correlation": 0.997945
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 56,
+          "frame": 56,
+          "mae": 2.9123,
+          "correlation": 0.998
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 57,
+          "frame": 57,
+          "mae": 2.9062,
+          "correlation": 0.998019
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 58,
+          "frame": 58,
+          "mae": 2.901,
+          "correlation": 0.998056
+        }
+      ]
+    },
+    {
+      "asset": "MouthSide-b.png",
+      "language": "english",
+      "orientation": "side",
+      "phoneme": "b",
+      "sourceGroup": "side_words_A",
+      "maxMAE": 2.9006,
+      "minCorrelation": 0.99763,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 90,
+          "frame": 90,
+          "mae": 2.8777,
+          "correlation": 0.99763
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 91,
+          "frame": 91,
+          "mae": 2.9006,
+          "correlation": 0.997677
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 92,
+          "frame": 92,
+          "mae": 2.8999,
+          "correlation": 0.997815
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 93,
+          "frame": 93,
+          "mae": 2.8644,
+          "correlation": 0.997945
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 94,
+          "frame": 94,
+          "mae": 2.8753,
+          "correlation": 0.997921
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 95,
+          "frame": 95,
+          "mae": 2.864,
+          "correlation": 0.997992
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 96,
+          "frame": 96,
+          "mae": 2.8639,
+          "correlation": 0.997996
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 97,
+          "frame": 97,
+          "mae": 2.8633,
+          "correlation": 0.998021
+        }
+      ]
+    },
+    {
+      "asset": "MouthSide-f.png",
+      "language": "english",
+      "orientation": "side",
+      "phoneme": "f",
+      "sourceGroup": "side_words_A",
+      "maxMAE": 2.9476,
+      "minCorrelation": 0.997585,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 186,
+          "frame": 186,
+          "mae": 2.8875,
+          "correlation": 0.997657
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 187,
+          "frame": 187,
+          "mae": 2.9042,
+          "correlation": 0.997585
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 188,
+          "frame": 188,
+          "mae": 2.9031,
+          "correlation": 0.997855
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 189,
+          "frame": 189,
+          "mae": 2.9476,
+          "correlation": 0.997944
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 190,
+          "frame": 190,
+          "mae": 2.9171,
+          "correlation": 0.998066
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 191,
+          "frame": 191,
+          "mae": 2.9189,
+          "correlation": 0.997982
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 192,
+          "frame": 192,
+          "mae": 2.9011,
+          "correlation": 0.99786
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 193,
+          "frame": 193,
+          "mae": 2.8259,
+          "correlation": 0.997885
+        }
+      ]
+    },
+    {
+      "asset": "MouthSide-v.png",
+      "language": "english",
+      "orientation": "side",
+      "phoneme": "v",
+      "sourceGroup": "side_words_B_notext",
+      "maxMAE": 2.894,
+      "minCorrelation": 0.997759,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 27,
+          "frame": 27,
+          "mae": 2.8036,
+          "correlation": 0.997812
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 28,
+          "frame": 28,
+          "mae": 2.8207,
+          "correlation": 0.997759
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 29,
+          "frame": 29,
+          "mae": 2.8488,
+          "correlation": 0.997849
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 30,
+          "frame": 30,
+          "mae": 2.894,
+          "correlation": 0.9978
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 31,
+          "frame": 31,
+          "mae": 2.8649,
+          "correlation": 0.997906
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 32,
+          "frame": 32,
+          "mae": 2.8672,
+          "correlation": 0.997909
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 33,
+          "frame": 33,
+          "mae": 2.861,
+          "correlation": 0.997939
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 34,
+          "frame": 34,
+          "mae": 2.8788,
+          "correlation": 0.997893
+        }
+      ]
+    },
+    {
+      "asset": "MouthSide-th.png",
+      "language": "english",
+      "orientation": "side",
+      "phoneme": "th",
+      "sourceGroup": "side_words_B_notext",
+      "maxMAE": 2.9188,
+      "minCorrelation": 0.997719,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 69,
+          "frame": 69,
+          "mae": 2.9188,
+          "correlation": 0.997719
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 70,
+          "frame": 70,
+          "mae": 2.9076,
+          "correlation": 0.997726
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 71,
+          "frame": 71,
+          "mae": 2.8675,
+          "correlation": 0.997825
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 72,
+          "frame": 72,
+          "mae": 2.8748,
+          "correlation": 0.997823
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 73,
+          "frame": 73,
+          "mae": 2.8821,
+          "correlation": 0.997789
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 74,
+          "frame": 74,
+          "mae": 2.8625,
+          "correlation": 0.997865
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 75,
+          "frame": 75,
+          "mae": 2.8671,
+          "correlation": 0.997799
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 76,
+          "frame": 76,
+          "mae": 2.8791,
+          "correlation": 0.997745
+        }
+      ]
+    },
+    {
+      "asset": "MouthSide-dh.png",
+      "language": "english",
+      "orientation": "side",
+      "phoneme": "dh",
+      "sourceGroup": "side_words_B_notext",
+      "maxMAE": 2.8952,
+      "minCorrelation": 0.997675,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 102,
+          "frame": 102,
+          "mae": 2.8952,
+          "correlation": 0.997675
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 103,
+          "frame": 103,
+          "mae": 2.8637,
+          "correlation": 0.997737
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 104,
+          "frame": 104,
+          "mae": 2.8657,
+          "correlation": 0.997823
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 105,
+          "frame": 105,
+          "mae": 2.8377,
+          "correlation": 0.997871
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 106,
+          "frame": 106,
+          "mae": 2.8401,
+          "correlation": 0.997902
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 107,
+          "frame": 107,
+          "mae": 2.8513,
+          "correlation": 0.9979
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 108,
+          "frame": 108,
+          "mae": 2.8518,
+          "correlation": 0.997925
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 109,
+          "frame": 109,
+          "mae": 2.8416,
+          "correlation": 0.997933
+        }
+      ]
+    },
+    {
+      "asset": "MouthSide-t.png",
+      "language": "english",
+      "orientation": "side",
+      "phoneme": "t",
+      "sourceGroup": "side_words_B_notext",
+      "maxMAE": 2.8747,
+      "minCorrelation": 0.997819,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 177,
+          "frame": 177,
+          "mae": 2.8485,
+          "correlation": 0.997819
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 178,
+          "frame": 178,
+          "mae": 2.8504,
+          "correlation": 0.997864
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 179,
+          "frame": 179,
+          "mae": 2.8673,
+          "correlation": 0.997823
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 180,
+          "frame": 180,
+          "mae": 2.8598,
+          "correlation": 0.997879
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 181,
+          "frame": 181,
+          "mae": 2.8579,
+          "correlation": 0.997883
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 182,
+          "frame": 182,
+          "mae": 2.8542,
+          "correlation": 0.997895
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 183,
+          "frame": 183,
+          "mae": 2.8741,
+          "correlation": 0.997841
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 184,
+          "frame": 184,
+          "mae": 2.8747,
+          "correlation": 0.997829
+        }
+      ]
+    },
+    {
+      "asset": "MouthSide-d.png",
+      "language": "english",
+      "orientation": "side",
+      "phoneme": "d",
+      "sourceGroup": "side_words_C",
+      "maxMAE": 2.8746,
+      "minCorrelation": 0.997652,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 11,
+          "frame": 11,
+          "mae": 2.8564,
+          "correlation": 0.997704
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 12,
+          "frame": 12,
+          "mae": 2.8706,
+          "correlation": 0.997686
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 13,
+          "frame": 13,
+          "mae": 2.8694,
+          "correlation": 0.997671
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 14,
+          "frame": 14,
+          "mae": 2.8632,
+          "correlation": 0.997668
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 15,
+          "frame": 15,
+          "mae": 2.8678,
+          "correlation": 0.997669
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 16,
+          "frame": 16,
+          "mae": 2.8661,
+          "correlation": 0.997652
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 17,
+          "frame": 17,
+          "mae": 2.8711,
+          "correlation": 0.997663
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 18,
+          "frame": 18,
+          "mae": 2.8746,
+          "correlation": 0.997695
+        }
+      ]
+    },
+    {
+      "asset": "MouthSide-n.png",
+      "language": "english",
+      "orientation": "side",
+      "phoneme": "n",
+      "sourceGroup": "side_words_C",
+      "maxMAE": 2.912,
+      "minCorrelation": 0.99765,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 47,
+          "frame": 47,
+          "mae": 2.8951,
+          "correlation": 0.99765
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 48,
+          "frame": 48,
+          "mae": 2.8765,
+          "correlation": 0.997822
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 49,
+          "frame": 49,
+          "mae": 2.8639,
+          "correlation": 0.997965
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 50,
+          "frame": 50,
+          "mae": 2.8783,
+          "correlation": 0.998032
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 51,
+          "frame": 51,
+          "mae": 2.8778,
+          "correlation": 0.998117
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 52,
+          "frame": 52,
+          "mae": 2.881,
+          "correlation": 0.998134
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 53,
+          "frame": 53,
+          "mae": 2.912,
+          "correlation": 0.998207
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 54,
+          "frame": 54,
+          "mae": 2.8832,
+          "correlation": 0.998254
+        }
+      ]
+    },
+    {
+      "asset": "MouthSide-l.png",
+      "language": "english",
+      "orientation": "side",
+      "phoneme": "l",
+      "sourceGroup": "side_words_C",
+      "maxMAE": 2.8789,
+      "minCorrelation": 0.99822,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 93,
+          "frame": 93,
+          "mae": 2.8696,
+          "correlation": 0.99822
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 94,
+          "frame": 94,
+          "mae": 2.8789,
+          "correlation": 0.998242
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 95,
+          "frame": 95,
+          "mae": 2.86,
+          "correlation": 0.998305
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 96,
+          "frame": 96,
+          "mae": 2.8349,
+          "correlation": 0.998369
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 97,
+          "frame": 97,
+          "mae": 2.8143,
+          "correlation": 0.998412
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 98,
+          "frame": 98,
+          "mae": 2.8497,
+          "correlation": 0.998366
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 99,
+          "frame": 99,
+          "mae": 2.8416,
+          "correlation": 0.998371
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 100,
+          "frame": 100,
+          "mae": 2.8639,
+          "correlation": 0.998289
+        }
+      ]
+    },
+    {
+      "asset": "MouthSide-r.png",
+      "language": "english",
+      "orientation": "side",
+      "phoneme": "r",
+      "sourceGroup": "side_words_C",
+      "maxMAE": 2.8619,
+      "minCorrelation": 0.9981,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 178,
+          "frame": 178,
+          "mae": 2.82,
+          "correlation": 0.998139
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 179,
+          "frame": 179,
+          "mae": 2.8117,
+          "correlation": 0.99814
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 180,
+          "frame": 180,
+          "mae": 2.792,
+          "correlation": 0.99815
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 181,
+          "frame": 181,
+          "mae": 2.785,
+          "correlation": 0.998156
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 182,
+          "frame": 182,
+          "mae": 2.7906,
+          "correlation": 0.998176
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 183,
+          "frame": 183,
+          "mae": 2.8116,
+          "correlation": 0.9981
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 184,
+          "frame": 184,
+          "mae": 2.8209,
+          "correlation": 0.998162
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 185,
+          "frame": 185,
+          "mae": 2.8619,
+          "correlation": 0.998103
+        }
+      ]
+    },
+    {
+      "asset": "MouthSide-k.png",
+      "language": "english",
+      "orientation": "side",
+      "phoneme": "k",
+      "sourceGroup": "side_words_D_again",
+      "maxMAE": 2.9593,
+      "minCorrelation": 0.99788,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 18,
+          "frame": 18,
+          "mae": 2.8953,
+          "correlation": 0.99788
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 19,
+          "frame": 19,
+          "mae": 2.9088,
+          "correlation": 0.997899
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 20,
+          "frame": 20,
+          "mae": 2.9019,
+          "correlation": 0.997977
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 21,
+          "frame": 21,
+          "mae": 2.9261,
+          "correlation": 0.998004
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 22,
+          "frame": 22,
+          "mae": 2.9252,
+          "correlation": 0.998067
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 23,
+          "frame": 23,
+          "mae": 2.957,
+          "correlation": 0.998055
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 24,
+          "frame": 24,
+          "mae": 2.9539,
+          "correlation": 0.998082
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 25,
+          "frame": 25,
+          "mae": 2.9593,
+          "correlation": 0.998105
+        }
+      ]
+    },
+    {
+      "asset": "MouthSide-g.png",
+      "language": "english",
+      "orientation": "side",
+      "phoneme": "g",
+      "sourceGroup": "side_words_D_again",
+      "maxMAE": 2.888,
+      "minCorrelation": 0.997995,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 77,
+          "frame": 77,
+          "mae": 2.888,
+          "correlation": 0.998238
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 78,
+          "frame": 78,
+          "mae": 2.8778,
+          "correlation": 0.998265
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 79,
+          "frame": 79,
+          "mae": 2.8777,
+          "correlation": 0.998246
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 80,
+          "frame": 80,
+          "mae": 2.8634,
+          "correlation": 0.998161
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 81,
+          "frame": 81,
+          "mae": 2.8509,
+          "correlation": 0.998102
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 82,
+          "frame": 82,
+          "mae": 2.8444,
+          "correlation": 0.997995
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 83,
+          "frame": 83,
+          "mae": 2.8264,
+          "correlation": 0.998011
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 84,
+          "frame": 84,
+          "mae": 2.8174,
+          "correlation": 0.99805
+        }
+      ]
+    },
+    {
+      "asset": "MouthSide-ng.png",
+      "language": "english",
+      "orientation": "side",
+      "phoneme": "ng",
+      "sourceGroup": "side_words_D_again",
+      "maxMAE": 2.8684,
+      "minCorrelation": 0.997692,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 161,
+          "frame": 161,
+          "mae": 2.8614,
+          "correlation": 0.997821
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 162,
+          "frame": 162,
+          "mae": 2.8684,
+          "correlation": 0.997723
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 163,
+          "frame": 163,
+          "mae": 2.8506,
+          "correlation": 0.997729
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 164,
+          "frame": 164,
+          "mae": 2.8267,
+          "correlation": 0.997753
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 165,
+          "frame": 165,
+          "mae": 2.8285,
+          "correlation": 0.997724
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 166,
+          "frame": 166,
+          "mae": 2.8464,
+          "correlation": 0.997706
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 167,
+          "frame": 167,
+          "mae": 2.8463,
+          "correlation": 0.997692
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 168,
+          "frame": 168,
+          "mae": 2.8417,
+          "correlation": 0.997724
+        }
+      ]
+    },
+    {
+      "asset": "MouthSide-h.png",
+      "language": "english",
+      "orientation": "side",
+      "phoneme": "h",
+      "sourceGroup": "side_words_D_again",
+      "maxMAE": 2.9437,
+      "minCorrelation": 0.997711,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 203,
+          "frame": 203,
+          "mae": 2.9169,
+          "correlation": 0.998257
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 204,
+          "frame": 204,
+          "mae": 2.9194,
+          "correlation": 0.99826
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 205,
+          "frame": 205,
+          "mae": 2.9297,
+          "correlation": 0.998246
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 206,
+          "frame": 206,
+          "mae": 2.9163,
+          "correlation": 0.998296
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 207,
+          "frame": 207,
+          "mae": 2.8738,
+          "correlation": 0.998321
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 208,
+          "frame": 208,
+          "mae": 2.9249,
+          "correlation": 0.998129
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 209,
+          "frame": 209,
+          "mae": 2.9389,
+          "correlation": 0.997891
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 210,
+          "frame": 210,
+          "mae": 2.9437,
+          "correlation": 0.997711
+        }
+      ]
+    },
+    {
+      "asset": "MouthSide-s.png",
+      "language": "english",
+      "orientation": "side",
+      "phoneme": "s",
+      "sourceGroup": "side_words_E",
+      "maxMAE": 2.8997,
+      "minCorrelation": 0.997352,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 14,
+          "frame": 14,
+          "mae": 2.8977,
+          "correlation": 0.99739
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 15,
+          "frame": 15,
+          "mae": 2.8927,
+          "correlation": 0.997419
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 16,
+          "frame": 16,
+          "mae": 2.8931,
+          "correlation": 0.997355
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 17,
+          "frame": 17,
+          "mae": 2.8869,
+          "correlation": 0.997352
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 18,
+          "frame": 18,
+          "mae": 2.8528,
+          "correlation": 0.997412
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 19,
+          "frame": 19,
+          "mae": 2.8529,
+          "correlation": 0.997535
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 20,
+          "frame": 20,
+          "mae": 2.841,
+          "correlation": 0.997668
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 21,
+          "frame": 21,
+          "mae": 2.8997,
+          "correlation": 0.997723
+        }
+      ]
+    },
+    {
+      "asset": "MouthSide-z.png",
+      "language": "english",
+      "orientation": "side",
+      "phoneme": "z",
+      "sourceGroup": "side_words_E",
+      "maxMAE": 2.9105,
+      "minCorrelation": 0.998163,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 87,
+          "frame": 87,
+          "mae": 2.8403,
+          "correlation": 0.998163
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 88,
+          "frame": 88,
+          "mae": 2.838,
+          "correlation": 0.998179
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 89,
+          "frame": 89,
+          "mae": 2.8289,
+          "correlation": 0.99819
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 90,
+          "frame": 90,
+          "mae": 2.8577,
+          "correlation": 0.998167
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 91,
+          "frame": 91,
+          "mae": 2.8689,
+          "correlation": 0.998218
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 92,
+          "frame": 92,
+          "mae": 2.8833,
+          "correlation": 0.998183
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 93,
+          "frame": 93,
+          "mae": 2.8952,
+          "correlation": 0.998214
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 94,
+          "frame": 94,
+          "mae": 2.9105,
+          "correlation": 0.998172
+        }
+      ]
+    },
+    {
+      "asset": "MouthSide-sh.png",
+      "language": "english",
+      "orientation": "side",
+      "phoneme": "sh",
+      "sourceGroup": "side_words_E",
+      "maxMAE": 2.8984,
+      "minCorrelation": 0.998163,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 139,
+          "frame": 139,
+          "mae": 2.8533,
+          "correlation": 0.998193
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 140,
+          "frame": 140,
+          "mae": 2.8383,
+          "correlation": 0.998206
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 141,
+          "frame": 141,
+          "mae": 2.856,
+          "correlation": 0.998163
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 142,
+          "frame": 142,
+          "mae": 2.8551,
+          "correlation": 0.9982
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 143,
+          "frame": 143,
+          "mae": 2.8679,
+          "correlation": 0.9982
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 144,
+          "frame": 144,
+          "mae": 2.8928,
+          "correlation": 0.99818
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 145,
+          "frame": 145,
+          "mae": 2.8948,
+          "correlation": 0.998185
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 146,
+          "frame": 146,
+          "mae": 2.8984,
+          "correlation": 0.998214
+        }
+      ]
+    },
+    {
+      "asset": "MouthSide-zh.png",
+      "language": "english",
+      "orientation": "side",
+      "phoneme": "zh",
+      "sourceGroup": "side_words_E",
+      "maxMAE": 2.9235,
+      "minCorrelation": 0.997671,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 198,
+          "frame": 198,
+          "mae": 2.8814,
+          "correlation": 0.997898
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 199,
+          "frame": 199,
+          "mae": 2.8824,
+          "correlation": 0.997739
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 200,
+          "frame": 200,
+          "mae": 2.8825,
+          "correlation": 0.997753
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 201,
+          "frame": 201,
+          "mae": 2.8716,
+          "correlation": 0.99781
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 202,
+          "frame": 202,
+          "mae": 2.8908,
+          "correlation": 0.997756
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 203,
+          "frame": 203,
+          "mae": 2.913,
+          "correlation": 0.997782
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 204,
+          "frame": 204,
+          "mae": 2.9235,
+          "correlation": 0.997765
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 205,
+          "frame": 205,
+          "mae": 2.916,
+          "correlation": 0.997671
+        }
+      ]
+    },
+    {
+      "asset": "MouthSide-ch.png",
+      "language": "english",
+      "orientation": "side",
+      "phoneme": "ch",
+      "sourceGroup": "side_words_F",
+      "maxMAE": 2.9606,
+      "minCorrelation": 0.997724,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 8,
+          "frame": 8,
+          "mae": 2.8156,
+          "correlation": 0.997765
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 9,
+          "frame": 9,
+          "mae": 2.8392,
+          "correlation": 0.997724
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 10,
+          "frame": 10,
+          "mae": 2.8697,
+          "correlation": 0.997877
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 11,
+          "frame": 11,
+          "mae": 2.93,
+          "correlation": 0.997849
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 12,
+          "frame": 12,
+          "mae": 2.9505,
+          "correlation": 0.997946
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 13,
+          "frame": 13,
+          "mae": 2.9606,
+          "correlation": 0.998045
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 14,
+          "frame": 14,
+          "mae": 2.9145,
+          "correlation": 0.998142
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 15,
+          "frame": 15,
+          "mae": 2.9154,
+          "correlation": 0.998115
+        }
+      ]
+    },
+    {
+      "asset": "MouthSide-jh.png",
+      "language": "english",
+      "orientation": "side",
+      "phoneme": "jh",
+      "sourceGroup": "side_words_F",
+      "maxMAE": 2.9112,
+      "minCorrelation": 0.997792,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 50,
+          "frame": 50,
+          "mae": 2.8316,
+          "correlation": 0.997812
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 51,
+          "frame": 51,
+          "mae": 2.8534,
+          "correlation": 0.997792
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 52,
+          "frame": 52,
+          "mae": 2.8487,
+          "correlation": 0.997792
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 53,
+          "frame": 53,
+          "mae": 2.9085,
+          "correlation": 0.997967
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 54,
+          "frame": 54,
+          "mae": 2.8863,
+          "correlation": 0.998131
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 55,
+          "frame": 55,
+          "mae": 2.9004,
+          "correlation": 0.998129
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 56,
+          "frame": 56,
+          "mae": 2.9112,
+          "correlation": 0.99812
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 57,
+          "frame": 57,
+          "mae": 2.9022,
+          "correlation": 0.99799
+        }
+      ]
+    },
+    {
+      "asset": "MouthSide-w.png",
+      "language": "english",
+      "orientation": "side",
+      "phoneme": "w",
+      "sourceGroup": "side_words_F",
+      "maxMAE": 2.8674,
+      "minCorrelation": 0.997821,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 108,
+          "frame": 108,
+          "mae": 2.8205,
+          "correlation": 0.997821
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 109,
+          "frame": 109,
+          "mae": 2.8135,
+          "correlation": 0.997857
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 110,
+          "frame": 110,
+          "mae": 2.8429,
+          "correlation": 0.997843
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 111,
+          "frame": 111,
+          "mae": 2.8279,
+          "correlation": 0.997945
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 112,
+          "frame": 112,
+          "mae": 2.8054,
+          "correlation": 0.998022
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 113,
+          "frame": 113,
+          "mae": 2.8185,
+          "correlation": 0.99798
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 114,
+          "frame": 114,
+          "mae": 2.8264,
+          "correlation": 0.997914
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 115,
+          "frame": 115,
+          "mae": 2.8674,
+          "correlation": 0.997835
+        }
+      ]
+    },
+    {
+      "asset": "MouthSide-y.png",
+      "language": "english",
+      "orientation": "side",
+      "phoneme": "y",
+      "sourceGroup": "side_words_F",
+      "maxMAE": 3.0364,
+      "minCorrelation": 0.997684,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 163,
+          "frame": 163,
+          "mae": 2.9201,
+          "correlation": 0.997733
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 164,
+          "frame": 164,
+          "mae": 2.9328,
+          "correlation": 0.997684
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 165,
+          "frame": 165,
+          "mae": 2.9308,
+          "correlation": 0.997746
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 166,
+          "frame": 166,
+          "mae": 2.9565,
+          "correlation": 0.997797
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 167,
+          "frame": 167,
+          "mae": 3.0364,
+          "correlation": 0.997903
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 168,
+          "frame": 168,
+          "mae": 3.0012,
+          "correlation": 0.998098
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 169,
+          "frame": 169,
+          "mae": 3.0066,
+          "correlation": 0.998085
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 170,
+          "frame": 170,
+          "mae": 3.0079,
+          "correlation": 0.99803
+        }
+      ]
+    },
+    {
+      "asset": "MouthFrontMandarin-b.png",
+      "language": "mandarin",
+      "orientation": "front",
+      "phoneme": "b",
+      "sourceGroup": "front_mandarin_1",
+      "maxMAE": 2.1041,
+      "minCorrelation": 0.99836,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 11,
+          "frame": 11,
+          "mae": 2.0816,
+          "correlation": 0.99836
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 12,
+          "frame": 12,
+          "mae": 2.0642,
+          "correlation": 0.998389
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 13,
+          "frame": 13,
+          "mae": 2.0789,
+          "correlation": 0.998382
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 14,
+          "frame": 14,
+          "mae": 2.0892,
+          "correlation": 0.998362
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 15,
+          "frame": 15,
+          "mae": 2.0925,
+          "correlation": 0.998375
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 16,
+          "frame": 16,
+          "mae": 2.0869,
+          "correlation": 0.998401
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 17,
+          "frame": 17,
+          "mae": 2.0946,
+          "correlation": 0.998397
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 18,
+          "frame": 18,
+          "mae": 2.1041,
+          "correlation": 0.998417
+        }
+      ]
+    },
+    {
+      "asset": "MouthFrontMandarin-p.png",
+      "language": "mandarin",
+      "orientation": "front",
+      "phoneme": "p",
+      "sourceGroup": "front_mandarin_1",
+      "maxMAE": 2.1492,
+      "minCorrelation": 0.998261,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 68,
+          "frame": 68,
+          "mae": 2.0846,
+          "correlation": 0.998315
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 69,
+          "frame": 69,
+          "mae": 2.098,
+          "correlation": 0.998312
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 70,
+          "frame": 70,
+          "mae": 2.1266,
+          "correlation": 0.998356
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 71,
+          "frame": 71,
+          "mae": 2.1208,
+          "correlation": 0.998384
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 72,
+          "frame": 72,
+          "mae": 2.1239,
+          "correlation": 0.998383
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 73,
+          "frame": 73,
+          "mae": 2.1424,
+          "correlation": 0.998351
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 74,
+          "frame": 74,
+          "mae": 2.1492,
+          "correlation": 0.998291
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 75,
+          "frame": 75,
+          "mae": 2.1444,
+          "correlation": 0.998261
+        }
+      ]
+    },
+    {
+      "asset": "MouthFrontMandarin-m.png",
+      "language": "mandarin",
+      "orientation": "front",
+      "phoneme": "m",
+      "sourceGroup": "front_mandarin_1",
+      "maxMAE": 2.1435,
+      "minCorrelation": 0.998233,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 78,
+          "frame": 78,
+          "mae": 2.1435,
+          "correlation": 0.99825
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 79,
+          "frame": 79,
+          "mae": 2.141,
+          "correlation": 0.998255
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 80,
+          "frame": 80,
+          "mae": 2.1243,
+          "correlation": 0.998341
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 81,
+          "frame": 81,
+          "mae": 2.1199,
+          "correlation": 0.998365
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 82,
+          "frame": 82,
+          "mae": 2.1392,
+          "correlation": 0.998306
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 83,
+          "frame": 83,
+          "mae": 2.1275,
+          "correlation": 0.998279
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 84,
+          "frame": 84,
+          "mae": 2.117,
+          "correlation": 0.998263
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 85,
+          "frame": 85,
+          "mae": 2.1309,
+          "correlation": 0.998233
+        }
+      ]
+    },
+    {
+      "asset": "MouthFrontMandarin-f.png",
+      "language": "mandarin",
+      "orientation": "front",
+      "phoneme": "f",
+      "sourceGroup": "front_mandarin_1",
+      "maxMAE": 2.1876,
+      "minCorrelation": 0.998244,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 105,
+          "frame": 105,
+          "mae": 2.1496,
+          "correlation": 0.998244
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 106,
+          "frame": 106,
+          "mae": 2.1485,
+          "correlation": 0.998276
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 107,
+          "frame": 107,
+          "mae": 2.152,
+          "correlation": 0.998272
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 108,
+          "frame": 108,
+          "mae": 2.1556,
+          "correlation": 0.998283
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 109,
+          "frame": 109,
+          "mae": 2.1652,
+          "correlation": 0.998257
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 110,
+          "frame": 110,
+          "mae": 2.1725,
+          "correlation": 0.998264
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 111,
+          "frame": 111,
+          "mae": 2.1593,
+          "correlation": 0.998269
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 112,
+          "frame": 112,
+          "mae": 2.1876,
+          "correlation": 0.998245
+        }
+      ]
+    },
+    {
+      "asset": "MouthFrontMandarin-d.png",
+      "language": "mandarin",
+      "orientation": "front",
+      "phoneme": "d",
+      "sourceGroup": "front_mandarin_1",
+      "maxMAE": 2.1864,
+      "minCorrelation": 0.998207,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 127,
+          "frame": 127,
+          "mae": 2.1587,
+          "correlation": 0.998229
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 128,
+          "frame": 128,
+          "mae": 2.166,
+          "correlation": 0.998234
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 129,
+          "frame": 129,
+          "mae": 2.1864,
+          "correlation": 0.998239
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 130,
+          "frame": 130,
+          "mae": 2.1797,
+          "correlation": 0.998231
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 131,
+          "frame": 131,
+          "mae": 2.1828,
+          "correlation": 0.998246
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 132,
+          "frame": 132,
+          "mae": 2.1814,
+          "correlation": 0.998243
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 133,
+          "frame": 133,
+          "mae": 2.1797,
+          "correlation": 0.998221
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 134,
+          "frame": 134,
+          "mae": 2.1823,
+          "correlation": 0.998207
+        }
+      ]
+    },
+    {
+      "asset": "MouthFrontMandarin-t.png",
+      "language": "mandarin",
+      "orientation": "front",
+      "phoneme": "t",
+      "sourceGroup": "front_mandarin_1",
+      "maxMAE": 2.1602,
+      "minCorrelation": 0.998264,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 157,
+          "frame": 157,
+          "mae": 2.1469,
+          "correlation": 0.998273
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 158,
+          "frame": 158,
+          "mae": 2.1533,
+          "correlation": 0.998264
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 159,
+          "frame": 159,
+          "mae": 2.1518,
+          "correlation": 0.998279
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 160,
+          "frame": 160,
+          "mae": 2.1497,
+          "correlation": 0.998315
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 161,
+          "frame": 161,
+          "mae": 2.1498,
+          "correlation": 0.998321
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 162,
+          "frame": 162,
+          "mae": 2.1524,
+          "correlation": 0.998326
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 163,
+          "frame": 163,
+          "mae": 2.1548,
+          "correlation": 0.998315
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 164,
+          "frame": 164,
+          "mae": 2.1602,
+          "correlation": 0.99828
+        }
+      ]
+    },
+    {
+      "asset": "MouthFrontMandarin-n.png",
+      "language": "mandarin",
+      "orientation": "front",
+      "phoneme": "n",
+      "sourceGroup": "front_mandarin_1",
+      "maxMAE": 2.2323,
+      "minCorrelation": 0.998155,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 190,
+          "frame": 190,
+          "mae": 2.2096,
+          "correlation": 0.998356
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 191,
+          "frame": 191,
+          "mae": 2.2187,
+          "correlation": 0.998362
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 192,
+          "frame": 192,
+          "mae": 2.2238,
+          "correlation": 0.998345
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 193,
+          "frame": 193,
+          "mae": 2.2323,
+          "correlation": 0.998343
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 194,
+          "frame": 194,
+          "mae": 2.2165,
+          "correlation": 0.998328
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 195,
+          "frame": 195,
+          "mae": 2.2176,
+          "correlation": 0.998278
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 196,
+          "frame": 196,
+          "mae": 2.2084,
+          "correlation": 0.998204
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 197,
+          "frame": 197,
+          "mae": 2.2134,
+          "correlation": 0.998155
+        }
+      ]
+    },
+    {
+      "asset": "MouthFrontMandarin-l.png",
+      "language": "mandarin",
+      "orientation": "front",
+      "phoneme": "l",
+      "sourceGroup": "front_mandarin_1",
+      "maxMAE": 2.2303,
+      "minCorrelation": 0.998286,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 204,
+          "frame": 204,
+          "mae": 2.2301,
+          "correlation": 0.998286
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 205,
+          "frame": 205,
+          "mae": 2.2303,
+          "correlation": 0.998306
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 206,
+          "frame": 206,
+          "mae": 2.2261,
+          "correlation": 0.998296
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 207,
+          "frame": 207,
+          "mae": 2.2154,
+          "correlation": 0.998308
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 208,
+          "frame": 208,
+          "mae": 2.211,
+          "correlation": 0.99833
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 209,
+          "frame": 209,
+          "mae": 2.217,
+          "correlation": 0.998338
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 210,
+          "frame": 210,
+          "mae": 2.2281,
+          "correlation": 0.998295
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 211,
+          "frame": 211,
+          "mae": 2.2057,
+          "correlation": 0.9983
+        }
+      ]
+    },
+    {
+      "asset": "MouthFrontMandarin-g.png",
+      "language": "mandarin",
+      "orientation": "front",
+      "phoneme": "g",
+      "sourceGroup": "front_mandarin_2",
+      "maxMAE": 2.1454,
+      "minCorrelation": 0.998117,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 6,
+          "frame": 6,
+          "mae": 2.1205,
+          "correlation": 0.998147
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 7,
+          "frame": 7,
+          "mae": 2.1261,
+          "correlation": 0.998128
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 8,
+          "frame": 8,
+          "mae": 2.1291,
+          "correlation": 0.998117
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 9,
+          "frame": 9,
+          "mae": 2.1292,
+          "correlation": 0.998132
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 10,
+          "frame": 10,
+          "mae": 2.1262,
+          "correlation": 0.998144
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 11,
+          "frame": 11,
+          "mae": 2.1331,
+          "correlation": 0.99814
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 12,
+          "frame": 12,
+          "mae": 2.1238,
+          "correlation": 0.998161
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 13,
+          "frame": 13,
+          "mae": 2.1454,
+          "correlation": 0.998137
+        }
+      ]
+    },
+    {
+      "asset": "MouthFrontMandarin-k.png",
+      "language": "mandarin",
+      "orientation": "front",
+      "phoneme": "k",
+      "sourceGroup": "front_mandarin_2",
+      "maxMAE": 2.2125,
+      "minCorrelation": 0.998167,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 28,
+          "frame": 28,
+          "mae": 2.193,
+          "correlation": 0.998191
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 29,
+          "frame": 29,
+          "mae": 2.1917,
+          "correlation": 0.998197
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 30,
+          "frame": 30,
+          "mae": 2.1963,
+          "correlation": 0.998203
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 31,
+          "frame": 31,
+          "mae": 2.2049,
+          "correlation": 0.998178
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 32,
+          "frame": 32,
+          "mae": 2.2022,
+          "correlation": 0.998207
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 33,
+          "frame": 33,
+          "mae": 2.208,
+          "correlation": 0.998167
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 34,
+          "frame": 34,
+          "mae": 2.2125,
+          "correlation": 0.998176
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 35,
+          "frame": 35,
+          "mae": 2.1922,
+          "correlation": 0.9982
+        }
+      ]
+    },
+    {
+      "asset": "MouthFrontMandarin-h.png",
+      "language": "mandarin",
+      "orientation": "front",
+      "phoneme": "h",
+      "sourceGroup": "front_mandarin_2",
+      "maxMAE": 2.2352,
+      "minCorrelation": 0.998189,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 51,
+          "frame": 51,
+          "mae": 2.2352,
+          "correlation": 0.9982
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 52,
+          "frame": 52,
+          "mae": 2.2344,
+          "correlation": 0.998189
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 53,
+          "frame": 53,
+          "mae": 2.2129,
+          "correlation": 0.998226
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 54,
+          "frame": 54,
+          "mae": 2.2061,
+          "correlation": 0.99822
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 55,
+          "frame": 55,
+          "mae": 2.1993,
+          "correlation": 0.998215
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 56,
+          "frame": 56,
+          "mae": 2.213,
+          "correlation": 0.998202
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 57,
+          "frame": 57,
+          "mae": 2.2106,
+          "correlation": 0.9982
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 58,
+          "frame": 58,
+          "mae": 2.2162,
+          "correlation": 0.998201
+        }
+      ]
+    },
+    {
+      "asset": "MouthFrontMandarin-j.png",
+      "language": "mandarin",
+      "orientation": "front",
+      "phoneme": "j",
+      "sourceGroup": "front_mandarin_2",
+      "maxMAE": 2.2651,
+      "minCorrelation": 0.998183,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 75,
+          "frame": 75,
+          "mae": 2.2287,
+          "correlation": 0.998206
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 76,
+          "frame": 76,
+          "mae": 2.2338,
+          "correlation": 0.998226
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 77,
+          "frame": 77,
+          "mae": 2.2428,
+          "correlation": 0.998206
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 78,
+          "frame": 78,
+          "mae": 2.2497,
+          "correlation": 0.998189
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 79,
+          "frame": 79,
+          "mae": 2.252,
+          "correlation": 0.998207
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 80,
+          "frame": 80,
+          "mae": 2.2481,
+          "correlation": 0.998211
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 81,
+          "frame": 81,
+          "mae": 2.2521,
+          "correlation": 0.998197
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 82,
+          "frame": 82,
+          "mae": 2.2651,
+          "correlation": 0.998183
+        }
+      ]
+    },
+    {
+      "asset": "MouthFrontMandarin-q.png",
+      "language": "mandarin",
+      "orientation": "front",
+      "phoneme": "q",
+      "sourceGroup": "front_mandarin_2",
+      "maxMAE": 2.2548,
+      "minCorrelation": 0.998156,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 93,
+          "frame": 93,
+          "mae": 2.2305,
+          "correlation": 0.998174
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 94,
+          "frame": 94,
+          "mae": 2.2282,
+          "correlation": 0.998203
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 95,
+          "frame": 95,
+          "mae": 2.2399,
+          "correlation": 0.998169
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 96,
+          "frame": 96,
+          "mae": 2.2329,
+          "correlation": 0.998167
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 97,
+          "frame": 97,
+          "mae": 2.2296,
+          "correlation": 0.998192
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 98,
+          "frame": 98,
+          "mae": 2.2447,
+          "correlation": 0.998173
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 99,
+          "frame": 99,
+          "mae": 2.2548,
+          "correlation": 0.998156
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 100,
+          "frame": 100,
+          "mae": 2.2526,
+          "correlation": 0.998156
+        }
+      ]
+    },
+    {
+      "asset": "MouthFrontMandarin-x.png",
+      "language": "mandarin",
+      "orientation": "front",
+      "phoneme": "x",
+      "sourceGroup": "front_mandarin_2",
+      "maxMAE": 2.2711,
+      "minCorrelation": 0.998107,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 121,
+          "frame": 121,
+          "mae": 2.2711,
+          "correlation": 0.998107
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 122,
+          "frame": 122,
+          "mae": 2.24,
+          "correlation": 0.998137
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 123,
+          "frame": 123,
+          "mae": 2.2316,
+          "correlation": 0.998162
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 124,
+          "frame": 124,
+          "mae": 2.2347,
+          "correlation": 0.998171
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 125,
+          "frame": 125,
+          "mae": 2.2293,
+          "correlation": 0.99818
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 126,
+          "frame": 126,
+          "mae": 2.2282,
+          "correlation": 0.998178
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 127,
+          "frame": 127,
+          "mae": 2.2428,
+          "correlation": 0.99817
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 128,
+          "frame": 128,
+          "mae": 2.2427,
+          "correlation": 0.998162
+        }
+      ]
+    },
+    {
+      "asset": "MouthFrontMandarin-zh.png",
+      "language": "mandarin",
+      "orientation": "front",
+      "phoneme": "zh",
+      "sourceGroup": "front_mandarin_2",
+      "maxMAE": 2.2337,
+      "minCorrelation": 0.998195,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 191,
+          "frame": 191,
+          "mae": 2.2039,
+          "correlation": 0.998247
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 192,
+          "frame": 192,
+          "mae": 2.212,
+          "correlation": 0.998241
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 193,
+          "frame": 193,
+          "mae": 2.2119,
+          "correlation": 0.998212
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 194,
+          "frame": 194,
+          "mae": 2.2053,
+          "correlation": 0.998233
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 195,
+          "frame": 195,
+          "mae": 2.2121,
+          "correlation": 0.998217
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 196,
+          "frame": 196,
+          "mae": 2.2109,
+          "correlation": 0.998211
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 197,
+          "frame": 197,
+          "mae": 2.2303,
+          "correlation": 0.998197
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 198,
+          "frame": 198,
+          "mae": 2.2337,
+          "correlation": 0.998195
+        }
+      ]
+    },
+    {
+      "asset": "MouthFrontMandarin-ch.png",
+      "language": "mandarin",
+      "orientation": "front",
+      "phoneme": "ch",
+      "sourceGroup": "front_mandarin_2",
+      "maxMAE": 2.2452,
+      "minCorrelation": 0.998136,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 206,
+          "frame": 206,
+          "mae": 2.2452,
+          "correlation": 0.998136
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 207,
+          "frame": 207,
+          "mae": 2.2322,
+          "correlation": 0.998165
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 208,
+          "frame": 208,
+          "mae": 2.2341,
+          "correlation": 0.998169
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 209,
+          "frame": 209,
+          "mae": 2.2342,
+          "correlation": 0.998151
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 210,
+          "frame": 210,
+          "mae": 2.2407,
+          "correlation": 0.998158
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 211,
+          "frame": 211,
+          "mae": 2.2243,
+          "correlation": 0.998177
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 212,
+          "frame": 212,
+          "mae": 2.229,
+          "correlation": 0.998171
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 213,
+          "frame": 213,
+          "mae": 2.2287,
+          "correlation": 0.998152
+        }
+      ]
+    },
+    {
+      "asset": "MouthFrontMandarin-sh.png",
+      "language": "mandarin",
+      "orientation": "front",
+      "phoneme": "sh",
+      "sourceGroup": "front_mandarin_3",
+      "maxMAE": 2.1476,
+      "minCorrelation": 0.998246,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 7,
+          "frame": 7,
+          "mae": 2.1236,
+          "correlation": 0.998246
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 8,
+          "frame": 8,
+          "mae": 2.1253,
+          "correlation": 0.998259
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 9,
+          "frame": 9,
+          "mae": 2.1397,
+          "correlation": 0.998267
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 10,
+          "frame": 10,
+          "mae": 2.1278,
+          "correlation": 0.998301
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 11,
+          "frame": 11,
+          "mae": 2.13,
+          "correlation": 0.998303
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 12,
+          "frame": 12,
+          "mae": 2.1423,
+          "correlation": 0.998301
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 13,
+          "frame": 13,
+          "mae": 2.1457,
+          "correlation": 0.998285
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 14,
+          "frame": 14,
+          "mae": 2.1476,
+          "correlation": 0.998295
+        }
+      ]
+    },
+    {
+      "asset": "MouthFrontMandarin-r.png",
+      "language": "mandarin",
+      "orientation": "front",
+      "phoneme": "r",
+      "sourceGroup": "front_mandarin_3",
+      "maxMAE": 2.1833,
+      "minCorrelation": 0.998239,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 41,
+          "frame": 41,
+          "mae": 2.1747,
+          "correlation": 0.998242
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 42,
+          "frame": 42,
+          "mae": 2.1825,
+          "correlation": 0.998239
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 43,
+          "frame": 43,
+          "mae": 2.1752,
+          "correlation": 0.998264
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 44,
+          "frame": 44,
+          "mae": 2.1833,
+          "correlation": 0.998265
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 45,
+          "frame": 45,
+          "mae": 2.1777,
+          "correlation": 0.998283
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 46,
+          "frame": 46,
+          "mae": 2.1739,
+          "correlation": 0.998283
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 47,
+          "frame": 47,
+          "mae": 2.175,
+          "correlation": 0.998277
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 48,
+          "frame": 48,
+          "mae": 2.1786,
+          "correlation": 0.998265
+        }
+      ]
+    },
+    {
+      "asset": "MouthFrontMandarin-z.png",
+      "language": "mandarin",
+      "orientation": "front",
+      "phoneme": "z",
+      "sourceGroup": "front_mandarin_3",
+      "maxMAE": 2.1722,
+      "minCorrelation": 0.998226,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 70,
+          "frame": 70,
+          "mae": 2.1722,
+          "correlation": 0.998226
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 71,
+          "frame": 71,
+          "mae": 2.1531,
+          "correlation": 0.998273
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 72,
+          "frame": 72,
+          "mae": 2.1513,
+          "correlation": 0.998279
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 73,
+          "frame": 73,
+          "mae": 2.1542,
+          "correlation": 0.998286
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 74,
+          "frame": 74,
+          "mae": 2.165,
+          "correlation": 0.998254
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 75,
+          "frame": 75,
+          "mae": 2.1592,
+          "correlation": 0.998272
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 76,
+          "frame": 76,
+          "mae": 2.1594,
+          "correlation": 0.998273
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 77,
+          "frame": 77,
+          "mae": 2.1569,
+          "correlation": 0.998276
+        }
+      ]
+    },
+    {
+      "asset": "MouthFrontMandarin-c.png",
+      "language": "mandarin",
+      "orientation": "front",
+      "phoneme": "c",
+      "sourceGroup": "front_mandarin_3",
+      "maxMAE": 2.1787,
+      "minCorrelation": 0.998228,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 101,
+          "frame": 101,
+          "mae": 2.1778,
+          "correlation": 0.998236
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 102,
+          "frame": 102,
+          "mae": 2.1753,
+          "correlation": 0.998236
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 103,
+          "frame": 103,
+          "mae": 2.1765,
+          "correlation": 0.998228
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 104,
+          "frame": 104,
+          "mae": 2.1732,
+          "correlation": 0.99826
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 105,
+          "frame": 105,
+          "mae": 2.1657,
+          "correlation": 0.998278
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 106,
+          "frame": 106,
+          "mae": 2.1719,
+          "correlation": 0.998279
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 107,
+          "frame": 107,
+          "mae": 2.1787,
+          "correlation": 0.998267
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 108,
+          "frame": 108,
+          "mae": 2.1784,
+          "correlation": 0.998276
+        }
+      ]
+    },
+    {
+      "asset": "MouthFrontMandarin-s.png",
+      "language": "mandarin",
+      "orientation": "front",
+      "phoneme": "s",
+      "sourceGroup": "front_mandarin_3",
+      "maxMAE": 2.1939,
+      "minCorrelation": 0.998224,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 136,
+          "frame": 136,
+          "mae": 2.1875,
+          "correlation": 0.998224
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 137,
+          "frame": 137,
+          "mae": 2.1744,
+          "correlation": 0.998243
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 138,
+          "frame": 138,
+          "mae": 2.1939,
+          "correlation": 0.998225
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 139,
+          "frame": 139,
+          "mae": 2.171,
+          "correlation": 0.998261
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 140,
+          "frame": 140,
+          "mae": 2.1691,
+          "correlation": 0.998277
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 141,
+          "frame": 141,
+          "mae": 2.1736,
+          "correlation": 0.998259
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 142,
+          "frame": 142,
+          "mae": 2.1719,
+          "correlation": 0.998257
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 143,
+          "frame": 143,
+          "mae": 2.1625,
+          "correlation": 0.998268
+        }
+      ]
+    },
+    {
+      "asset": "MouthFrontMandarin-y.png",
+      "language": "mandarin",
+      "orientation": "front",
+      "phoneme": "y",
+      "sourceGroup": "front_mandarin_3",
+      "maxMAE": 2.2079,
+      "minCorrelation": 0.998219,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 171,
+          "frame": 171,
+          "mae": 2.1894,
+          "correlation": 0.998259
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 172,
+          "frame": 172,
+          "mae": 2.2079,
+          "correlation": 0.998219
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 173,
+          "frame": 173,
+          "mae": 2.1846,
+          "correlation": 0.998284
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 174,
+          "frame": 174,
+          "mae": 2.1963,
+          "correlation": 0.998265
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 175,
+          "frame": 175,
+          "mae": 2.1919,
+          "correlation": 0.998286
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 176,
+          "frame": 176,
+          "mae": 2.1957,
+          "correlation": 0.998261
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 177,
+          "frame": 177,
+          "mae": 2.1898,
+          "correlation": 0.998269
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 178,
+          "frame": 178,
+          "mae": 2.1918,
+          "correlation": 0.998284
+        }
+      ]
+    },
+    {
+      "asset": "MouthFrontMandarin-w.png",
+      "language": "mandarin",
+      "orientation": "front",
+      "phoneme": "w",
+      "sourceGroup": "front_mandarin_3",
+      "maxMAE": 2.1672,
+      "minCorrelation": 0.998306,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 204,
+          "frame": 204,
+          "mae": 2.1672,
+          "correlation": 0.998306
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 205,
+          "frame": 205,
+          "mae": 2.138,
+          "correlation": 0.998335
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 206,
+          "frame": 206,
+          "mae": 2.131,
+          "correlation": 0.998357
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 207,
+          "frame": 207,
+          "mae": 2.1268,
+          "correlation": 0.998358
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 208,
+          "frame": 208,
+          "mae": 2.124,
+          "correlation": 0.998353
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 209,
+          "frame": 209,
+          "mae": 2.1382,
+          "correlation": 0.998345
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 210,
+          "frame": 210,
+          "mae": 2.1363,
+          "correlation": 0.998346
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 211,
+          "frame": 211,
+          "mae": 2.1401,
+          "correlation": 0.998363
+        }
+      ]
+    },
+    {
+      "asset": "MouthSideMandarin-b.png",
+      "language": "mandarin",
+      "orientation": "side",
+      "phoneme": "b",
+      "sourceGroup": "side_mandarin_clean_A",
+      "maxMAE": 2.8389,
+      "minCorrelation": 0.99715,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 54,
+          "frame": 54,
+          "mae": 2.8389,
+          "correlation": 0.99715
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 55,
+          "frame": 55,
+          "mae": 2.8072,
+          "correlation": 0.997201
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 56,
+          "frame": 56,
+          "mae": 2.795,
+          "correlation": 0.997212
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 57,
+          "frame": 57,
+          "mae": 2.8061,
+          "correlation": 0.997222
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 58,
+          "frame": 58,
+          "mae": 2.7837,
+          "correlation": 0.997314
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 59,
+          "frame": 59,
+          "mae": 2.8001,
+          "correlation": 0.997279
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 60,
+          "frame": 60,
+          "mae": 2.7923,
+          "correlation": 0.997303
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 61,
+          "frame": 61,
+          "mae": 2.7863,
+          "correlation": 0.997275
+        }
+      ]
+    },
+    {
+      "asset": "MouthSideMandarin-p.png",
+      "language": "mandarin",
+      "orientation": "side",
+      "phoneme": "p",
+      "sourceGroup": "side_mandarin_clean_A",
+      "maxMAE": 2.8068,
+      "minCorrelation": 0.997038,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 76,
+          "frame": 76,
+          "mae": 2.8068,
+          "correlation": 0.997038
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 77,
+          "frame": 77,
+          "mae": 2.7998,
+          "correlation": 0.99706
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 78,
+          "frame": 78,
+          "mae": 2.7777,
+          "correlation": 0.997139
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 79,
+          "frame": 79,
+          "mae": 2.7647,
+          "correlation": 0.997207
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 80,
+          "frame": 80,
+          "mae": 2.7683,
+          "correlation": 0.997274
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 81,
+          "frame": 81,
+          "mae": 2.784,
+          "correlation": 0.997256
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 82,
+          "frame": 82,
+          "mae": 2.7896,
+          "correlation": 0.997251
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 83,
+          "frame": 83,
+          "mae": 2.7933,
+          "correlation": 0.997277
+        }
+      ]
+    },
+    {
+      "asset": "MouthSideMandarin-m.png",
+      "language": "mandarin",
+      "orientation": "side",
+      "phoneme": "m",
+      "sourceGroup": "side_mandarin_clean_A",
+      "maxMAE": 2.7571,
+      "minCorrelation": 0.997137,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 142,
+          "frame": 142,
+          "mae": 2.7556,
+          "correlation": 0.997137
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 143,
+          "frame": 143,
+          "mae": 2.7571,
+          "correlation": 0.997153
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 144,
+          "frame": 144,
+          "mae": 2.7546,
+          "correlation": 0.997179
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 145,
+          "frame": 145,
+          "mae": 2.7489,
+          "correlation": 0.997171
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 146,
+          "frame": 146,
+          "mae": 2.7543,
+          "correlation": 0.99716
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 147,
+          "frame": 147,
+          "mae": 2.7501,
+          "correlation": 0.997181
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 148,
+          "frame": 148,
+          "mae": 2.7525,
+          "correlation": 0.997164
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 149,
+          "frame": 149,
+          "mae": 2.7526,
+          "correlation": 0.997161
+        }
+      ]
+    },
+    {
+      "asset": "MouthSideMandarin-f.png",
+      "language": "mandarin",
+      "orientation": "side",
+      "phoneme": "f",
+      "sourceGroup": "side_mandarin_clean_A",
+      "maxMAE": 2.7873,
+      "minCorrelation": 0.99717,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 192,
+          "frame": 192,
+          "mae": 2.7649,
+          "correlation": 0.99717
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 193,
+          "frame": 193,
+          "mae": 2.7873,
+          "correlation": 0.997195
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 194,
+          "frame": 194,
+          "mae": 2.7821,
+          "correlation": 0.997193
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 195,
+          "frame": 195,
+          "mae": 2.7683,
+          "correlation": 0.997245
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 196,
+          "frame": 196,
+          "mae": 2.7763,
+          "correlation": 0.997288
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 197,
+          "frame": 197,
+          "mae": 2.7675,
+          "correlation": 0.99733
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 198,
+          "frame": 198,
+          "mae": 2.7663,
+          "correlation": 0.99731
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 199,
+          "frame": 199,
+          "mae": 2.7602,
+          "correlation": 0.997328
+        }
+      ]
+    },
+    {
+      "asset": "MouthSideMandarin-d.png",
+      "language": "mandarin",
+      "orientation": "side",
+      "phoneme": "d",
+      "sourceGroup": "side_mandarin_clean_B",
+      "maxMAE": 2.9062,
+      "minCorrelation": 0.997521,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 68,
+          "frame": 68,
+          "mae": 2.9043,
+          "correlation": 0.997521
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 69,
+          "frame": 69,
+          "mae": 2.9017,
+          "correlation": 0.997534
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 70,
+          "frame": 70,
+          "mae": 2.9004,
+          "correlation": 0.997597
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 71,
+          "frame": 71,
+          "mae": 2.8804,
+          "correlation": 0.99769
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 72,
+          "frame": 72,
+          "mae": 2.8966,
+          "correlation": 0.99765
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 73,
+          "frame": 73,
+          "mae": 2.8983,
+          "correlation": 0.997653
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 74,
+          "frame": 74,
+          "mae": 2.9062,
+          "correlation": 0.99759
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 75,
+          "frame": 75,
+          "mae": 2.8912,
+          "correlation": 0.997573
+        }
+      ]
+    },
+    {
+      "asset": "MouthSideMandarin-t.png",
+      "language": "mandarin",
+      "orientation": "side",
+      "phoneme": "t",
+      "sourceGroup": "side_mandarin_clean_B",
+      "maxMAE": 2.9435,
+      "minCorrelation": 0.997509,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 117,
+          "frame": 117,
+          "mae": 2.9052,
+          "correlation": 0.997509
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 118,
+          "frame": 118,
+          "mae": 2.9216,
+          "correlation": 0.997514
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 119,
+          "frame": 119,
+          "mae": 2.9059,
+          "correlation": 0.997542
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 120,
+          "frame": 120,
+          "mae": 2.9435,
+          "correlation": 0.997546
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 121,
+          "frame": 121,
+          "mae": 2.9175,
+          "correlation": 0.997593
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 122,
+          "frame": 122,
+          "mae": 2.899,
+          "correlation": 0.997633
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 123,
+          "frame": 123,
+          "mae": 2.9101,
+          "correlation": 0.997612
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 124,
+          "frame": 124,
+          "mae": 2.9407,
+          "correlation": 0.997553
+        }
+      ]
+    },
+    {
+      "asset": "MouthSideMandarin-n.png",
+      "language": "mandarin",
+      "orientation": "side",
+      "phoneme": "n",
+      "sourceGroup": "side_mandarin_clean_B",
+      "maxMAE": 2.9276,
+      "minCorrelation": 0.997494,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 167,
+          "frame": 167,
+          "mae": 2.9149,
+          "correlation": 0.997527
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 168,
+          "frame": 168,
+          "mae": 2.8918,
+          "correlation": 0.997617
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 169,
+          "frame": 169,
+          "mae": 2.9205,
+          "correlation": 0.997592
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 170,
+          "frame": 170,
+          "mae": 2.9259,
+          "correlation": 0.997551
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 171,
+          "frame": 171,
+          "mae": 2.9242,
+          "correlation": 0.997495
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 172,
+          "frame": 172,
+          "mae": 2.9276,
+          "correlation": 0.997502
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 173,
+          "frame": 173,
+          "mae": 2.8967,
+          "correlation": 0.997514
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 174,
+          "frame": 174,
+          "mae": 2.8951,
+          "correlation": 0.997494
+        }
+      ]
+    },
+    {
+      "asset": "MouthSideMandarin-l.png",
+      "language": "mandarin",
+      "orientation": "side",
+      "phoneme": "l",
+      "sourceGroup": "side_mandarin_clean_B",
+      "maxMAE": 2.965,
+      "minCorrelation": 0.997532,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 198,
+          "frame": 198,
+          "mae": 2.9288,
+          "correlation": 0.997572
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 199,
+          "frame": 199,
+          "mae": 2.9348,
+          "correlation": 0.997578
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 200,
+          "frame": 200,
+          "mae": 2.9529,
+          "correlation": 0.997532
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 201,
+          "frame": 201,
+          "mae": 2.965,
+          "correlation": 0.99757
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 202,
+          "frame": 202,
+          "mae": 2.9398,
+          "correlation": 0.997679
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 203,
+          "frame": 203,
+          "mae": 2.9315,
+          "correlation": 0.997689
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 204,
+          "frame": 204,
+          "mae": 2.9281,
+          "correlation": 0.997701
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 205,
+          "frame": 205,
+          "mae": 2.9407,
+          "correlation": 0.99769
+        }
+      ]
+    },
+    {
+      "asset": "MouthSideMandarin-g.png",
+      "language": "mandarin",
+      "orientation": "side",
+      "phoneme": "g",
+      "sourceGroup": "side_mandarin_2",
+      "maxMAE": 2.9275,
+      "minCorrelation": 0.997358,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 23,
+          "frame": 23,
+          "mae": 2.9021,
+          "correlation": 0.997358
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 24,
+          "frame": 24,
+          "mae": 2.8983,
+          "correlation": 0.997421
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 25,
+          "frame": 25,
+          "mae": 2.9063,
+          "correlation": 0.997461
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 26,
+          "frame": 26,
+          "mae": 2.9262,
+          "correlation": 0.997389
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 27,
+          "frame": 27,
+          "mae": 2.9062,
+          "correlation": 0.997485
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 28,
+          "frame": 28,
+          "mae": 2.9007,
+          "correlation": 0.997475
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 29,
+          "frame": 29,
+          "mae": 2.9155,
+          "correlation": 0.997472
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 30,
+          "frame": 30,
+          "mae": 2.9275,
+          "correlation": 0.997401
+        }
+      ]
+    },
+    {
+      "asset": "MouthSideMandarin-k.png",
+      "language": "mandarin",
+      "orientation": "side",
+      "phoneme": "k",
+      "sourceGroup": "side_mandarin_2",
+      "maxMAE": 2.9432,
+      "minCorrelation": 0.997233,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 46,
+          "frame": 46,
+          "mae": 2.9249,
+          "correlation": 0.997233
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 47,
+          "frame": 47,
+          "mae": 2.9432,
+          "correlation": 0.997244
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 48,
+          "frame": 48,
+          "mae": 2.9288,
+          "correlation": 0.997337
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 49,
+          "frame": 49,
+          "mae": 2.9164,
+          "correlation": 0.99738
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 50,
+          "frame": 50,
+          "mae": 2.9345,
+          "correlation": 0.997385
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 51,
+          "frame": 51,
+          "mae": 2.9246,
+          "correlation": 0.997372
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 52,
+          "frame": 52,
+          "mae": 2.9309,
+          "correlation": 0.997408
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 53,
+          "frame": 53,
+          "mae": 2.9358,
+          "correlation": 0.997396
+        }
+      ]
+    },
+    {
+      "asset": "MouthSideMandarin-h.png",
+      "language": "mandarin",
+      "orientation": "side",
+      "phoneme": "h",
+      "sourceGroup": "side_mandarin_2",
+      "maxMAE": 2.974,
+      "minCorrelation": 0.997234,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 72,
+          "frame": 72,
+          "mae": 2.942,
+          "correlation": 0.997305
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 73,
+          "frame": 73,
+          "mae": 2.9634,
+          "correlation": 0.997234
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 74,
+          "frame": 74,
+          "mae": 2.9492,
+          "correlation": 0.997345
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 75,
+          "frame": 75,
+          "mae": 2.9421,
+          "correlation": 0.997393
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 76,
+          "frame": 76,
+          "mae": 2.9588,
+          "correlation": 0.997326
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 77,
+          "frame": 77,
+          "mae": 2.974,
+          "correlation": 0.997292
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 78,
+          "frame": 78,
+          "mae": 2.9306,
+          "correlation": 0.997357
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 79,
+          "frame": 79,
+          "mae": 2.9319,
+          "correlation": 0.997363
+        }
+      ]
+    },
+    {
+      "asset": "MouthSideMandarin-j.png",
+      "language": "mandarin",
+      "orientation": "side",
+      "phoneme": "j",
+      "sourceGroup": "side_mandarin_2",
+      "maxMAE": 2.9607,
+      "minCorrelation": 0.997091,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 100,
+          "frame": 100,
+          "mae": 2.9371,
+          "correlation": 0.997091
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 101,
+          "frame": 101,
+          "mae": 2.9607,
+          "correlation": 0.99714
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 102,
+          "frame": 102,
+          "mae": 2.9551,
+          "correlation": 0.997224
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 103,
+          "frame": 103,
+          "mae": 2.9295,
+          "correlation": 0.997266
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 104,
+          "frame": 104,
+          "mae": 2.9308,
+          "correlation": 0.997277
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 105,
+          "frame": 105,
+          "mae": 2.9279,
+          "correlation": 0.997288
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 106,
+          "frame": 106,
+          "mae": 2.9297,
+          "correlation": 0.997277
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 107,
+          "frame": 107,
+          "mae": 2.946,
+          "correlation": 0.997192
+        }
+      ]
+    },
+    {
+      "asset": "MouthSideMandarin-q.png",
+      "language": "mandarin",
+      "orientation": "side",
+      "phoneme": "q",
+      "sourceGroup": "side_mandarin_2",
+      "maxMAE": 2.9622,
+      "minCorrelation": 0.997006,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 126,
+          "frame": 126,
+          "mae": 2.9191,
+          "correlation": 0.997049
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 127,
+          "frame": 127,
+          "mae": 2.9289,
+          "correlation": 0.997079
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 128,
+          "frame": 128,
+          "mae": 2.9622,
+          "correlation": 0.997006
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 129,
+          "frame": 129,
+          "mae": 2.9254,
+          "correlation": 0.997245
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 130,
+          "frame": 130,
+          "mae": 2.9264,
+          "correlation": 0.997222
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 131,
+          "frame": 131,
+          "mae": 2.9382,
+          "correlation": 0.997243
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 132,
+          "frame": 132,
+          "mae": 2.9332,
+          "correlation": 0.997279
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 133,
+          "frame": 133,
+          "mae": 2.9365,
+          "correlation": 0.997236
+        }
+      ]
+    },
+    {
+      "asset": "MouthSideMandarin-x.png",
+      "language": "mandarin",
+      "orientation": "side",
+      "phoneme": "x",
+      "sourceGroup": "side_mandarin_2",
+      "maxMAE": 2.9624,
+      "minCorrelation": 0.996958,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 155,
+          "frame": 155,
+          "mae": 2.9403,
+          "correlation": 0.997041
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 156,
+          "frame": 156,
+          "mae": 2.9337,
+          "correlation": 0.997007
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 157,
+          "frame": 157,
+          "mae": 2.9433,
+          "correlation": 0.997034
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 158,
+          "frame": 158,
+          "mae": 2.9624,
+          "correlation": 0.996958
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 159,
+          "frame": 159,
+          "mae": 2.9368,
+          "correlation": 0.997206
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 160,
+          "frame": 160,
+          "mae": 2.9245,
+          "correlation": 0.997258
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 161,
+          "frame": 161,
+          "mae": 2.9348,
+          "correlation": 0.997272
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 162,
+          "frame": 162,
+          "mae": 2.9479,
+          "correlation": 0.997242
+        }
+      ]
+    },
+    {
+      "asset": "MouthSideMandarin-zh.png",
+      "language": "mandarin",
+      "orientation": "side",
+      "phoneme": "zh",
+      "sourceGroup": "side_mandarin_2",
+      "maxMAE": 2.9642,
+      "minCorrelation": 0.997139,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 191,
+          "frame": 191,
+          "mae": 2.9314,
+          "correlation": 0.997239
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 192,
+          "frame": 192,
+          "mae": 2.9486,
+          "correlation": 0.997177
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 193,
+          "frame": 193,
+          "mae": 2.9365,
+          "correlation": 0.997229
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 194,
+          "frame": 194,
+          "mae": 2.9442,
+          "correlation": 0.997191
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 195,
+          "frame": 195,
+          "mae": 2.943,
+          "correlation": 0.997223
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 196,
+          "frame": 196,
+          "mae": 2.9536,
+          "correlation": 0.997186
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 197,
+          "frame": 197,
+          "mae": 2.956,
+          "correlation": 0.997147
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 198,
+          "frame": 198,
+          "mae": 2.9642,
+          "correlation": 0.997139
+        }
+      ]
+    },
+    {
+      "asset": "MouthSideMandarin-ch.png",
+      "language": "mandarin",
+      "orientation": "side",
+      "phoneme": "ch",
+      "sourceGroup": "side_mandarin_2",
+      "maxMAE": 2.9755,
+      "minCorrelation": 0.997069,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 210,
+          "frame": 210,
+          "mae": 2.9324,
+          "correlation": 0.997069
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 211,
+          "frame": 211,
+          "mae": 2.9344,
+          "correlation": 0.997098
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 212,
+          "frame": 212,
+          "mae": 2.9508,
+          "correlation": 0.997114
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 213,
+          "frame": 213,
+          "mae": 2.9755,
+          "correlation": 0.997088
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 214,
+          "frame": 214,
+          "mae": 2.9368,
+          "correlation": 0.997285
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 215,
+          "frame": 215,
+          "mae": 2.9292,
+          "correlation": 0.997287
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 216,
+          "frame": 216,
+          "mae": 2.9349,
+          "correlation": 0.997246
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 217,
+          "frame": 217,
+          "mae": 2.9422,
+          "correlation": 0.997252
+        }
+      ]
+    },
+    {
+      "asset": "MouthSideMandarin-sh.png",
+      "language": "mandarin",
+      "orientation": "side",
+      "phoneme": "sh",
+      "sourceGroup": "side_mandarin_3_clean_legacy",
+      "maxMAE": 2.8497,
+      "minCorrelation": 0.997453,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": null,
+          "frame": 54,
+          "mae": 2.8257,
+          "correlation": 0.997482
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": null,
+          "frame": 55,
+          "mae": 2.8261,
+          "correlation": 0.99748
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": null,
+          "frame": 56,
+          "mae": 2.8287,
+          "correlation": 0.997515
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": null,
+          "frame": 57,
+          "mae": 2.8232,
+          "correlation": 0.997517
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": null,
+          "frame": 58,
+          "mae": 2.8211,
+          "correlation": 0.997536
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": null,
+          "frame": 59,
+          "mae": 2.8365,
+          "correlation": 0.997473
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": null,
+          "frame": 60,
+          "mae": 2.8497,
+          "correlation": 0.997459
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": null,
+          "frame": 61,
+          "mae": 2.8405,
+          "correlation": 0.997453
+        }
+      ]
+    },
+    {
+      "asset": "MouthSideMandarin-r.png",
+      "language": "mandarin",
+      "orientation": "side",
+      "phoneme": "r",
+      "sourceGroup": "side_mandarin_3_clean_legacy",
+      "maxMAE": 2.8753,
+      "minCorrelation": 0.997382,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": null,
+          "frame": 80,
+          "mae": 2.8444,
+          "correlation": 0.997413
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": null,
+          "frame": 81,
+          "mae": 2.856,
+          "correlation": 0.997382
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": null,
+          "frame": 82,
+          "mae": 2.8564,
+          "correlation": 0.997427
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": null,
+          "frame": 83,
+          "mae": 2.8485,
+          "correlation": 0.997466
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": null,
+          "frame": 84,
+          "mae": 2.8585,
+          "correlation": 0.99748
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": null,
+          "frame": 85,
+          "mae": 2.8567,
+          "correlation": 0.997469
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": null,
+          "frame": 86,
+          "mae": 2.8753,
+          "correlation": 0.997405
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": null,
+          "frame": 87,
+          "mae": 2.8511,
+          "correlation": 0.997513
+        }
+      ]
+    },
+    {
+      "asset": "MouthSideMandarin-z.png",
+      "language": "mandarin",
+      "orientation": "side",
+      "phoneme": "z",
+      "sourceGroup": "side_mandarin_3_clean_legacy",
+      "maxMAE": 2.8814,
+      "minCorrelation": 0.997391,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": null,
+          "frame": 85,
+          "mae": 2.864,
+          "correlation": 0.997478
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": null,
+          "frame": 86,
+          "mae": 2.8814,
+          "correlation": 0.997391
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": null,
+          "frame": 87,
+          "mae": 2.8525,
+          "correlation": 0.997513
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": null,
+          "frame": 88,
+          "mae": 2.8578,
+          "correlation": 0.997499
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": null,
+          "frame": 89,
+          "mae": 2.8608,
+          "correlation": 0.997454
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": null,
+          "frame": 90,
+          "mae": 2.862,
+          "correlation": 0.997461
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": null,
+          "frame": 91,
+          "mae": 2.8732,
+          "correlation": 0.997417
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": null,
+          "frame": 92,
+          "mae": 2.8653,
+          "correlation": 0.997426
+        }
+      ]
+    },
+    {
+      "asset": "MouthSideMandarin-c.png",
+      "language": "mandarin",
+      "orientation": "side",
+      "phoneme": "c",
+      "sourceGroup": "side_mandarin_clean_E",
+      "maxMAE": 2.896,
+      "minCorrelation": 0.997256,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 186,
+          "frame": 186,
+          "mae": 2.8903,
+          "correlation": 0.997307
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 187,
+          "frame": 187,
+          "mae": 2.896,
+          "correlation": 0.997256
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 188,
+          "frame": 188,
+          "mae": 2.8513,
+          "correlation": 0.997316
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 189,
+          "frame": 189,
+          "mae": 2.8407,
+          "correlation": 0.997372
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 190,
+          "frame": 190,
+          "mae": 2.8432,
+          "correlation": 0.997341
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 191,
+          "frame": 191,
+          "mae": 2.8418,
+          "correlation": 0.99732
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 192,
+          "frame": 192,
+          "mae": 2.8423,
+          "correlation": 0.997308
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 193,
+          "frame": 193,
+          "mae": 2.8401,
+          "correlation": 0.997327
+        }
+      ]
+    },
+    {
+      "asset": "MouthSideMandarin-s.png",
+      "language": "mandarin",
+      "orientation": "side",
+      "phoneme": "s",
+      "sourceGroup": "side_mandarin_clean_F",
+      "maxMAE": 2.8042,
+      "minCorrelation": 0.997434,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 16,
+          "frame": 16,
+          "mae": 2.7943,
+          "correlation": 0.997471
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 17,
+          "frame": 17,
+          "mae": 2.8042,
+          "correlation": 0.997434
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 18,
+          "frame": 18,
+          "mae": 2.7588,
+          "correlation": 0.997538
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 19,
+          "frame": 19,
+          "mae": 2.794,
+          "correlation": 0.997475
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 20,
+          "frame": 20,
+          "mae": 2.7892,
+          "correlation": 0.997509
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 21,
+          "frame": 21,
+          "mae": 2.7806,
+          "correlation": 0.997512
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 22,
+          "frame": 22,
+          "mae": 2.7911,
+          "correlation": 0.9975
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 23,
+          "frame": 23,
+          "mae": 2.777,
+          "correlation": 0.997488
+        }
+      ]
+    },
+    {
+      "asset": "MouthSideMandarin-y.png",
+      "language": "mandarin",
+      "orientation": "side",
+      "phoneme": "y",
+      "sourceGroup": "side_mandarin_clean_F",
+      "maxMAE": 2.8565,
+      "minCorrelation": 0.997543,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 81,
+          "frame": 81,
+          "mae": 2.8317,
+          "correlation": 0.99758
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 82,
+          "frame": 82,
+          "mae": 2.8374,
+          "correlation": 0.997599
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 83,
+          "frame": 83,
+          "mae": 2.842,
+          "correlation": 0.997592
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 84,
+          "frame": 84,
+          "mae": 2.8565,
+          "correlation": 0.997543
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 85,
+          "frame": 85,
+          "mae": 2.8547,
+          "correlation": 0.997551
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 86,
+          "frame": 86,
+          "mae": 2.8443,
+          "correlation": 0.997565
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 87,
+          "frame": 87,
+          "mae": 2.8357,
+          "correlation": 0.997595
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 88,
+          "frame": 88,
+          "mae": 2.8317,
+          "correlation": 0.997592
+        }
+      ]
+    },
+    {
+      "asset": "MouthSideMandarin-w.png",
+      "language": "mandarin",
+      "orientation": "side",
+      "phoneme": "w",
+      "sourceGroup": "side_mandarin_clean_F",
+      "maxMAE": 2.8787,
+      "minCorrelation": 0.997474,
+      "frames": [
+        {
+          "assetFrame": 1,
+          "expectedSourceFrame": 191,
+          "frame": 191,
+          "mae": 2.8432,
+          "correlation": 0.997561
+        },
+        {
+          "assetFrame": 2,
+          "expectedSourceFrame": 192,
+          "frame": 192,
+          "mae": 2.8726,
+          "correlation": 0.99752
+        },
+        {
+          "assetFrame": 3,
+          "expectedSourceFrame": 193,
+          "frame": 193,
+          "mae": 2.8644,
+          "correlation": 0.997516
+        },
+        {
+          "assetFrame": 4,
+          "expectedSourceFrame": 194,
+          "frame": 194,
+          "mae": 2.8607,
+          "correlation": 0.997521
+        },
+        {
+          "assetFrame": 5,
+          "expectedSourceFrame": 195,
+          "frame": 195,
+          "mae": 2.863,
+          "correlation": 0.997523
+        },
+        {
+          "assetFrame": 6,
+          "expectedSourceFrame": 196,
+          "frame": 196,
+          "mae": 2.8787,
+          "correlation": 0.997474
+        },
+        {
+          "assetFrame": 7,
+          "expectedSourceFrame": 197,
+          "frame": 197,
+          "mae": 2.868,
+          "correlation": 0.997554
+        },
+        {
+          "assetFrame": 8,
+          "expectedSourceFrame": 198,
+          "frame": 198,
+          "mae": 2.8608,
+          "correlation": 0.997535
+        }
+      ]
+    }
+  ]
+}
