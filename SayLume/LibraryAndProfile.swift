@@ -434,7 +434,7 @@ struct ProgressScreen: View {
             }
         }
         .frame(width: 112, height: 112)
-        .accessibilityLabel(chinese ? "本周练习 \(weeklyTotal) 遍，目标 \(weeklyGoal) 遍" : "\(weeklyTotal) takes this week out of a goal of \(weeklyGoal)")
+        .accessibilityLabel(chinese ? "本周练习 \(weeklyTotal) 遍，目标 \(weekGoal) 遍" : "\(weeklyTotal) takes this week out of a goal of \(weekGoal)")
     }
 
     private var overviewMetrics: some View {
